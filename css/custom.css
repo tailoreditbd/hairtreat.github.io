@@ -2704,6 +2704,73 @@ header.main-header .header-sticky.active{
 	padding-bottom: 30px;
 }
 
+.home-treatment-planning{
+	padding: 80px 0;
+	text-align: left;
+}
+
+.home-nrb-support{
+	background: var(--secondary-color);
+}
+
+.home-treatment-planning .section-title{
+	margin-bottom: 25px;
+}
+
+.home-treatment-planning .section-title .home-planning-heading{
+	display: block;
+	padding: 0;
+	font-size: 28px;
+	line-height: 1.35;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.home-treatment-planning .home-planning-heading::before{
+	display: none;
+}
+
+@media only screen and (min-width: 992px){
+	.home-treatment-planning .section-title h2.home-planning-heading{
+		font-size: 32px;
+	}
+
+	.home-treatment-planning .section-title h3.home-planning-heading{
+		font-size: 28px;
+	}
+}
+
+.home-planning-list{
+	columns: 2;
+	column-gap: 40px;
+}
+
+.home-planning-list li{
+	break-inside: avoid;
+}
+
+.home-planning-actions{
+	display: flex;
+	justify-content: flex-start;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin-top: 30px;
+}
+
+@media only screen and (max-width: 767px){
+	.home-treatment-planning{
+		padding: 50px 0;
+	}
+
+	.home-planning-list{
+		columns: 1;
+	}
+
+	.home-treatment-planning .section-title .home-planning-heading{
+		font-size: 24px;
+	}
+}
+
 .testimonials-intro{
 	padding: 70px 0 20px;
 }
