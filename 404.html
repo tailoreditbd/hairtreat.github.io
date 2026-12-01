@@ -41,144 +41,6 @@
 	<meta name="twitter:description" content="">
 	<meta name="twitter:image" content="">
 	<meta name="author" content="hairtreat.com.bd/">
-	<script>
-		(function () {
-			var path = window.location.pathname.replace(/\/+$/, '');
-			if (/\/(?:transplant|treatments)\/hair-transplant(?:\/index\.html|\/)?$/i.test(path)) {
-				window.location.replace(path.replace(/\/(?:transplant|treatments)\/hair-transplant(?:\/index\.html|\/)?$/i, '/hair-treatments/hair-transplant') + window.location.search + window.location.hash);
-				return;
-			}
-			var legacyHairMatch = path.match(/\/treatments\/(hair-prp|hair-line-correction|fue|gfc-prp)(?:\/index\.html|\/)?$/i);
-			if (legacyHairMatch) {
-				window.location.replace(path.replace(/\/treatments\/[^/]+(?:\/index\.html|\/)?$/i, '/hair-treatments/hair-transplant/' + legacyHairMatch[1].toLowerCase()) + window.location.search + window.location.hash);
-				return;
-			}
-			var legacyOtherMatch = path.match(/\/treatments\/(laser-hair-removal|p-shot)(?:\/index\.html|\/)?$/i);
-			if (legacyOtherMatch) {
-				window.location.replace(path.replace(/\/treatments\/[^/]+(?:\/index\.html|\/)?$/i, '/other-treatments/' + legacyOtherMatch[1].toLowerCase()) + window.location.search + window.location.hash);
-				return;
-			}
-			var legacyTransplantMatch = path.match(/\/transplant\/(hair-prp|hair-line-correction|fue|gfc-prp|eyebrow-transplant|female-hair-transplant|beard-transplant|fut-hair-transplant|sapphire-hair-transplant)(?:\/index\.html|\/)?$/i);
-			if (legacyTransplantMatch) {
-				window.location.replace(path.replace(/\/transplant\/[^/]+(?:\/index\.html|\/)?$/i, '/hair-treatments/hair-transplant/' + legacyTransplantMatch[1].toLowerCase()) + window.location.search + window.location.hash);
-				return;
-			}
-			var flatHairMatch = path.match(/\/hair-treatments\/(hair-prp|hair-line-correction|fue|gfc-prp|eyebrow-transplant|female-hair-transplant|beard-transplant|fut-hair-transplant|sapphire-hair-transplant)(?:\/index\.html|\/)?$/i);
-			if (flatHairMatch) {
-				window.location.replace(path.replace(/\/hair-treatments\/[^/]+(?:\/index\.html|\/)?$/i, '/hair-treatments/hair-transplant/' + flatHairMatch[1].toLowerCase()) + window.location.search + window.location.hash);
-				return;
-			}
-			var previousOtherMatch = path.match(/\/other-treatments\/(hair-prp|hair-line-correction|fue|gfc-prp|eyebrow-transplant|female-hair-transplant|beard-transplant|fut-hair-transplant|sapphire-hair-transplant)(?:\/index\.html|\/)?$/i);
-			if (previousOtherMatch) {
-				window.location.replace(path.replace(/\/other-treatments\/[^/]+(?:\/index\.html|\/)?$/i, '/hair-treatments/hair-transplant/' + previousOtherMatch[1].toLowerCase()) + window.location.search + window.location.hash);
-				return;
-			}
-			if (/\/transplant(?:\.html)?$/i.test(path)) {
-				window.location.replace(path.replace(/\/transplant(?:\.html)?$/i, '/other-treatments') + window.location.search + window.location.hash);
-				return;
-			}
-			if (/\/treatments(?:\.html)?$/i.test(path)) {
-				window.location.replace(path.replace(/\/treatments(?:\.html)?$/i, '/hair-treatments') + window.location.search + window.location.hash);
-				return;
-			}
-			if (/\/laser-hair-remover(?:\.html)?$/i.test(path)) {
-				window.location.replace(path.replace(/\/laser-hair-remover(?:\.html)?$/i, '/other-treatments/laser-hair-removal') + window.location.search + window.location.hash);
-				return;
-			}
-			var nestedHairMatch = path.match(/\/hair-treatments\/hair-transplant\/(hair-prp|hair-line-correction|fue|gfc-prp|eyebrow-transplant|female-hair-transplant|beard-transplant|fut-hair-transplant|sapphire-hair-transplant)(?:\.html)?$/i);
-			if (nestedHairMatch) {
-				var nestedHairTarget = path.replace(/\/hair-treatments\/hair-transplant\/[^/]+$/i, '/hair-treatments/hair-transplant/' + nestedHairMatch[1].toLowerCase());
-				if (nestedHairTarget !== path) {
-					window.location.replace(nestedHairTarget + window.location.search + window.location.hash);
-				}
-				return;
-			}
-			var otherMatch = path.match(/\/other-treatments\/(laser-hair-removal|p-shot)(?:\.html)?$/i);
-			if (otherMatch) {
-				var otherTarget = path.replace(/\/other-treatments\/[^/]+$/i, '/other-treatments/' + otherMatch[1].toLowerCase());
-				if (otherTarget !== path) {
-					window.location.replace(otherTarget + window.location.search + window.location.hash);
-				}
-				return;
-			}
-			var routes = {
-				'about': 'about.html',
-				'beard-transplant': 'beard-transplant.html',
-				'blog-single': 'blog-single.html',
-				'blog': 'blog/index.html',
-				'top-10-hair-transplant-clinics-in-bangladesh': 'blog/top-10-hair-transplant-clinics-in-bangladesh.html',
-				'book-appointment': 'book-appointment.html',
-				'case-study-single': 'case-study-single.html',
-				'case-study': 'case-study.html',
-				'codex-server-check': 'codex-server-check.html',
-				'contact': 'contact.html',
-				'dhaka': 'service-area/dhaka',
-				'eyebrow-transplant': 'eyebrow-transplant.html',
-				'faqs': 'faqs.html',
-				'female-hair-transplant': 'hair-treatments/hair-transplant/female-hair-transplant/index.html',
-				'form': 'form.html',
-				'fue': 'fue.html',
-				'fut-hair-transplant': 'fut-hair-transplant.html',
-				'gfc-prp': 'hair-treatments/hair-transplant/gfc-prp/index.html',
-				'gulshan': 'service-area/gulshan',
-				'banani': 'service-area/banani',
-				'hair-line-correction': 'hair-line-correction.html',
-				'hair-loss-treatment-for-saudi-arabia-nrbs': 'hair-loss-treatment-for-saudi-arabia-nrbs.html',
-				'hair-prp': 'hair-treatments/hair-transplant/hair-prp/index.html',
-				'hair-transplant-technique': 'hair-transplant-technique.html',
-				'hair-transplant-treatment': 'hair-transplant-treatment.html',
-				'hair-transplant': 'transplant/hair-transplant',
-				'hours-and-location': 'hours-and-location.html',
-				'image-gallery': 'image-gallery.html',
-				'index-image': 'index-image.html',
-				'index-slider': 'index-slider.html',
-				'index-video': 'index-video.html',
-				'laser-hair-removal': 'other-treatments/laser-hair-removal/index.html',
-				'laser-treatment': 'laser-treatment.html',
-				'moustache-transplant': 'moustache-transplant.html',
-				'p-shot': 'p-shot.html',
-				'hair-transplant-cost': 'hair-transplant-cost.html',
-				'reviews': 'results/patient-reviews/index.html',
-				'results': 'results/index.html',
-				'before-and-after': 'results/before-and-after/index.html',
-				'patient-stories': 'results/patient-stories/index.html',
-				'sapphire-hair-transplant': 'hair-treatments/method/sapphire/index.html',
-				'service-area': 'service-area.html',
-				'service-single': 'service-single.html',
-				'team-single': 'team-single.html',
-				'team': 'team.html',
-				'other-treatments': 'transplant.html',
-				'hair-treatments': 'treatments.html',
-				'uttara': 'service-area/uttara',
-				'video-gallery': 'video-gallery.html'
-			};
-
-			var match = path.match(/\/service-area\.html\/(uttara|uttura|gulshan|banani|dhaka)$/i);
-			if (match) {
-				var city = match[1].toLowerCase() === 'uttura' ? 'uttara' : match[1].toLowerCase();
-				window.location.replace(path.replace(/\/service-area\.html\/[^/]+$/i, '/service-area/' + city) + window.location.search + window.location.hash);
-				return;
-			}
-
-			var areaMatch = path.match(/\/service-area\/(uttara|uttura|gulshan|banani|dhaka)$/i);
-			if (areaMatch) {
-				var areaCity = areaMatch[1].toLowerCase() === 'uttura' ? 'uttara' : areaMatch[1].toLowerCase();
-				window.location.replace(path.replace(/\/service-area\/[^/]+$/i, '/' + areaCity + '.html') + window.location.search + window.location.hash);
-				return;
-			}
-
-			var blogArticleMatch = path.match(/\/blog\/top-10-hair-transplant-clinics-in-bangladesh$/i);
-			if (blogArticleMatch) {
-				window.location.replace(path + '.html' + window.location.search + window.location.hash);
-				return;
-			}
-
-			var slug = path.substring(path.lastIndexOf('/') + 1).replace(/\.html$/i, '').toLowerCase();
-			if (routes[slug]) {
-				window.location.replace(path.replace(/[^/]+$/, routes[slug]) + window.location.search + window.location.hash);
-			}
-		})();
-	</script>
 	<!-- Favicon Icon -->
 	<link rel="icon" type="image/svg+xml" href="images/favicon/hairtreat-favicon.svg">
 	<!-- Google Fonts Css-->
@@ -211,6 +73,7 @@
 
 		gtag('config', 'G-5SDWQWJSN2');
 	</script>
+    <script src="js/site-routing.js?v=seo-20261201"></script>
 </head>
 
 <body>
@@ -244,114 +107,114 @@
                             <ul class="navbar-nav ms-auto" id="menu">
                                 <li class="nav-item"><a class="nav-link" href="./">Home</a></li>
                                 <li class="nav-item submenu treatments-menu">
-                                    <a class="nav-link" href="hair-transplant">
+                                    <a class="nav-link" href="hair-transplant/">
                                         Hair Transplant
                                     </a>
 
                                     <ul>
 
                                         <li class="nav-item submenu method-menu">
-                                            <a class="nav-link" href="hair-transplant/method">
+                                            <a class="nav-link" href="hair-transplant/method/">
                                                 Method
                                             </a>
 
                                             <ul>
                                                 <li class="nav-item">
-                                                    <a class="nav-link" href="hair-transplant/method/fue">
+                                                    <a class="nav-link" href="hair-transplant/method/fue/">
                                                         FUE
                                                     </a>
                                                 </li>
 
                                                 <li class="nav-item">
-                                                    <a class="nav-link" href="hair-transplant/method/sapphire">
+                                                    <a class="nav-link" href="hair-transplant/method/sapphire/">
                                                         Sapphire
                                                     </a>
                                                 </li>
 
                                                 <li class="nav-item">
-                                                    <a class="nav-link" href="hair-transplant/method/bio-sapphire">
+                                                    <a class="nav-link" href="hair-transplant/method/bio-sapphire/">
                                                         Bio-Sapphire
                                                     </a>
                                                 </li>
 
                                                 <li class="nav-item">
-                                                    <a class="nav-link" href="hair-transplant/method/dhi">
+                                                    <a class="nav-link" href="hair-transplant/method/dhi/">
                                                         DHI
                                                     </a>
                                                 </li>
                                                 <li class="nav-item"><a class="nav-link"
-                                                        href="hair-transplant/method/fut-hair-transplant">FUT Hair
+                                                        href="hair-transplant/method/fut-hair-transplant/">FUT Hair
                                                         Transplant</a></li>
                                             </ul>
                                         </li>
 
                                         <li class="nav-item">
-                                            <a class="nav-link" href="hair-transplant/eyebrow-transplant">
+                                            <a class="nav-link" href="hair-transplant/eyebrow-transplant/">
                                                 Eyebrow Transplant
                                             </a>
                                         </li>
 
                                         <li class="nav-item">
-                                            <a class="nav-link" href="hair-transplant/female-hair-transplant">
+                                            <a class="nav-link" href="hair-transplant/female-hair-transplant/">
                                                 Female Hair Transplant
                                             </a>
                                         </li>
 
                                         <li class="nav-item">
-                                            <a class="nav-link" href="hair-transplant/beard-transplant">
+                                            <a class="nav-link" href="hair-transplant/beard-transplant/">
                                                 Beard Transplant
                                             </a>
                                         </li>
 
                                         <li class="nav-item">
-                                            <a class="nav-link" href="hair-transplant/hair-line-correction">
+                                            <a class="nav-link" href="hair-transplant/hair-line-correction/">
                                                 Hair Line Correction
                                             </a>
                                         </li>
                                     </ul>
                                 </li>
                                 <li class="nav-item submenu transplant-menu"><a class="nav-link"
-                                        href="other-treatments">Other Treatments</a>
+                                        href="other-treatments/">Other Treatments</a>
                                     <ul>
                                         <li class="nav-item submenu laser-hair-removal-menu"><a class="nav-link"
-                                                href="other-treatments/laser-hair-removal">Laser Hair Removal</a>
+                                                href="other-treatments/laser-hair-removal/">Laser Hair Removal</a>
                                             <ul>
                                                 <li class="nav-item"><a class="nav-link"
-                                                        href="other-treatments/laser-hair-removal/facial-hair">Facial
+                                                        href="other-treatments/laser-hair-removal/facial-hair/">Facial
                                                         Hair</a></li>
                                             </ul>
                                         </li>
-                                        <li class="nav-item"><a class="nav-link" href="other-treatments/hair-exosome-treatment">Hair Exosome Treatment</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="other-treatments/hair-exosome-treatment/">Hair Exosome Treatment</a></li>
 <li class="nav-item"><a class="nav-link"
-                                                href="other-treatments/p-shot">P-Shot</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="other-treatments/hair-prp">Hair
+                                                href="other-treatments/p-shot/">P-Shot</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="other-treatments/hair-prp/">Hair
                                                 PRP</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="other-treatments/gfc-prp">GFC
+                                        <li class="nav-item"><a class="nav-link" href="other-treatments/gfc-prp/">GFC
                                                 PRP</a></li>
                                     </ul>
                                 </li>
-                                <li class="nav-item"><a class="nav-link" href="blog">Blog</a></li>
+                                <li class="nav-item"><a class="nav-link" href="blog/">Blog</a></li>
                                 <li class="nav-item submenu results-menu">
-                                    <a class="nav-link" href="results">Results</a>
+                                    <a class="nav-link" href="results/">Results</a>
                                     <ul>
-                                        <li class="nav-item"><a class="nav-link" href="results/before-and-after">Before and After</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="results/patient-reviews">Patient Reviews</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="results/patient-stories">Patient Stories</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="results/before-and-after/">Before and After</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="results/patient-reviews/">Patient Reviews</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="results/patient-stories/">Patient Stories</a></li>
                                     </ul>
                                 </li>
                                 <li class="nav-item submenu about-menu">
                                     <a class="nav-link" href="about">About us</a>
                                     <ul>
-                                        <li class="nav-item"><a class="nav-link" href="about/doctors-profile">Doctor's Profile</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="about/doctors-profile/">Doctor's Profile</a></li>
                                         <li class="nav-item"><a class="nav-link"
-                                                href="about/hair-transplant-cost">Price &amp; Packages</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="about/hours-and-location">Hours
+                                                href="about/hair-transplant-cost/">Price &amp; Packages</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="about/hours-and-location/">Hours
                                                 &amp; Locations</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="about/awards-achievement">Awards
+                                        <li class="nav-item"><a class="nav-link" href="about/awards-achievement/">Awards
                                                 & Achievement</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="about/certifications">Certifications</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="about/certifications/">Certifications</a></li>
 
-                                        <li class="nav-item"><a class="nav-link" href="about/contact-us">Contact us</a>
+                                        <li class="nav-item"><a class="nav-link" href="about/contact-us/">Contact us</a>
                                         </li>
                                     </ul>
                                 </li>
@@ -476,13 +339,13 @@
 							<h3>Useful Pages</h3>
 							<ul>
 								<li><a href="./">Home</a></li>
-								<li><a href="hair-treatments">Treatments</a></li>
-								<li><a href="other-treatments">Transplant</a></li>
-								<li><a href="about/hours-and-location">Hours &amp; Locations</a></li>
-								<li><a href="about/hair-transplant-cost">Pricing</a></li>
-								<li><a href="results">Results</a></li>
+								<li><a href="hair-transplant/">Treatments</a></li>
+								<li><a href="other-treatments/">Transplant</a></li>
+								<li><a href="about/hours-and-location/">Hours &amp; Locations</a></li>
+								<li><a href="about/hair-transplant-cost/">Pricing</a></li>
+								<li><a href="results/">Results</a></li>
 								<li><a href="about">About us</a></li>
-								<li><a href="about/contact-us">Contact us</a></li>
+								<li><a href="about/contact-us/">Contact us</a></li>
 							</ul>
 						</div>
 						<!-- Footer Links End -->
@@ -491,22 +354,22 @@
 						<div class="footer-links footer-treatment-links">
 							<h3>Treatments</h3>
 							<ul>
-								<li><a href="hair-treatments/hair-transplant/hair-prp">Hair PRP</a></li>
-								<li><a href="hair-treatments/hair-transplant/hair-line-correction">Hair Line
+								<li><a href="other-treatments/hair-prp/">Hair PRP</a></li>
+								<li><a href="hair-transplant/hair-line-correction/">Hair Line
 										Correction</a></li>
-								<li><a href="hair-treatments/method/fue">FUE</a></li>
-								<li><a href="other-treatments/laser-hair-removal">Laser Hair Removal</a></li>
-								<li><a href="other-treatments/p-shot">P-Shot</a></li>
-								<li><a href="hair-treatments/hair-transplant/gfc-prp">GFC PRP</a></li>
-								<li><a href="hair-treatments/hair-transplant">Hair Transplant</a></li>
-								<li><a href="hair-treatments/hair-transplant/eyebrow-transplant">Eyebrow Transplant</a>
+								<li><a href="hair-transplant/method/fue/">FUE</a></li>
+								<li><a href="other-treatments/laser-hair-removal/">Laser Hair Removal</a></li>
+								<li><a href="other-treatments/p-shot/">P-Shot</a></li>
+								<li><a href="other-treatments/gfc-prp/">GFC PRP</a></li>
+								<li><a href="hair-transplant/">Hair Transplant</a></li>
+								<li><a href="hair-transplant/eyebrow-transplant/">Eyebrow Transplant</a>
 								</li>
-								<li><a href="hair-treatments/hair-transplant/female-hair-transplant">Female Hair
+								<li><a href="hair-transplant/female-hair-transplant/">Female Hair
 										Transplant</a></li>
-								<li><a href="hair-treatments/hair-transplant/beard-transplant">Beard Transplant</a></li>
-								<li><a href="hair-treatments/hair-transplant/fut-hair-transplant">FUT Hair
+								<li><a href="hair-transplant/beard-transplant/">Beard Transplant</a></li>
+								<li><a href="hair-transplant/method/fut-hair-transplant/">FUT Hair
 										Transplant</a></li>
-								<li><a href="hair-treatments/method/sapphire">Sapphire Hair Transplant</a></li>
+								<li><a href="hair-transplant/method/sapphire/">Sapphire Hair Transplant</a></li>
 							</ul>
 						</div>
 						<!-- Footer Links End -->
@@ -587,7 +450,7 @@
 	<!-- Wow js file -->
 	<script src="js/wow.min.js"></script>
 	<!-- Main Custom js file -->
-	<script src="js/function.js?v=about-doctors-profile-20261125"></script>
+	<script src="js/function.js?v=seo-20261201"></script>
 </body>
 
 </html>
