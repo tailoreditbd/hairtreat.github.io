@@ -128,7 +128,30 @@
         .patient-video-controls button:disabled { opacity: .4; }
         .patient-video-pagination { width: auto !important; text-align: center; }
         .patient-video-pagination .swiper-pagination-bullet-active { background: var(--accent-color); }
-    </style>
+
+.patient-review-content { padding: 30px 0; }
+.patient-review-content h3 { font-size: 28px; text-transform: none; }
+.patient-review-content .section-title { margin-bottom: 20px; }
+.patient-review-content p, .patient-review-content li { line-height: 1.8; }
+.patient-review-content li { margin-bottom: 12px; }
+@media (max-width: 767px) { .patient-review-content h3 { font-size: 24px; } }
+.patient-reviews-docs-cta .patient-reviews-cta-description { color: var(--white-color); font-size: 16px; line-height: 1.8; margin-bottom: 20px; }
+.patient-reviews-docs-cta .appointment-banner-phone a { font-size: clamp(18px, 2vw, 26px); }
+.patient-reviews-docs-cta .btn-appointment-red { white-space: normal; text-align: center; }
+#patientReviewsFaq .accordion-header[lang="bn"] .accordion-button { font-size: 19px; }
+#patientReviewsFaq .accordion-collapse[lang="bn"] .accordion-body p { font-size: 14px; }
+@media (max-width: 991px) { #patientReviewsFaq .accordion-header[lang="bn"] .accordion-button { font-size: 17px; } }
+@media (max-width: 767px) { #patientReviewsFaq .accordion-header[lang="bn"] .accordion-button { font-size: 15.5px; } }
+@media (max-width: 480px) { #patientReviewsFaq .accordion-header[lang="bn"] .accordion-button { font-size: 14px !important; } }
+
+.patient-review-content .section-title h3.section-title-h3-override { display: block; font-family: var(--accent-font); font-size: 28px; font-weight: 400; line-height: 1.35; letter-spacing: 0; text-transform: none; padding: 0; margin: 0; color: var(--primary-color); }
+.patient-review-doctor-section .about-us-images { padding: 0; max-width: 480px; margin: 0 auto; }
+.patient-review-doctor-section .about-img-1 { width: 100%; }
+.patient-review-doctor-section .about-img-1 img { width: 100%; height: auto; max-height: 580px; object-fit: contain; border-radius: 24px; }
+@media (max-width: 767px) { .patient-review-content .section-title h3.section-title-h3-override { font-size: 24px; } }
+.patient-review-doctor-details { padding-left: 35px; }
+@media (max-width: 991px) { .patient-review-doctor-details { padding-left: 0; } }
+</style>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-5SDWQWJSN2"></script>
     <script>
@@ -554,7 +577,7 @@
     </div> -->
     <!-- Why Choose Us Section End -->
 
-    
+
 
     <!-- Video Reviews Section Start -->
     <section class="patient-video-reviews" aria-labelledby="video-reviews-title" style="padding: 20px 0 60px;">
@@ -612,70 +635,86 @@
     </section>
     <!-- Video Reviews Section End -->
 
-    <!-- Consultation CTA Start -->
-    <section
-        class="page-book-appointment treatment-skin-analysis-section hair-transplant-appointment-section about-appointment-section">
+    <section class="patient-review-content patient-review-image-section">
         <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <div class="our-appointment-content">
-                        <div class="section-title">
-                            <p class="section-subtitle wow fadeInUp">Appointment</p>
-                            <h2 class="text-anime-style-3" data-cursor="-opaque">Book Your Free Consultation Today</h2>
-                            <p class="wow fadeInUp" data-wow-delay="0.2s">Ready to talk about your hair? Call us or send
-                                a request, and our team will contact you to arrange a time that works for you.</p>
-                        </div>
-                        <div class="appointment-content-body">
-                            <div class="appointment-item wow fadeInUp" data-wow-delay="0.2s">
-                                <div class="icon-box"><img src="images/icon-appointment-item-1.svg"
-                                        alt="Book a consultation"></div>
-                                <div class="appointment-item-content">
-                                    <p><a class="about-appointment-link" href="book-appointment">Book Free
-                                            Consultation</a></p>
-                                </div>
-                            </div>
-                            <div class="appointment-item hair-transplant-appointment-hours wow fadeInUp"
-                                data-wow-delay="0.4s">
-                                <div class="icon-box"><img src="images/icon-appointment-item-2.svg"
-                                        alt="Contact HairTreat"></div>
-                                <div class="appointment-item-content">
-                                    <p><a class="about-appointment-link" href="about/contact-us">Contact Us</a></p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6"><div class="about-us-images"><div class="about-img-1"><figure class="image-anime"><img src="images/choose-us-section-2.png" alt="HairTreat patient care and treatment" loading="lazy"></figure></div>
+<div class="about-img-2"><figure class="image-anime"><img src="images/choose-hair-treat-section-1.png" alt="HairTreat clinic and patient support" loading="lazy"></figure></div></div></div>
+                <div class="col-lg-6"><div class="about-us-content"><div class="section-title"><h3 class="section-title-h3-override">What patients say most often</h3></div><p>Across our reviews, the same things come up again and again.</p><ul class="clinic-focus-list"><li>Natural-looking results: Patients say their new hair looks natural, and friends and family notice the difference.</li><li>A comfortable procedure: Many describe the treatment as smooth and painless.</li><li>Quick recovery: Patients report an easy recovery after their hair transplant.</li><li>A doctor who listens: Patients say the doctor takes time to listen and explains each step in detail.</li><li>A supportive team: Patients mention a professional team that put them at ease throughout.</li></ul></div></div>
+            </div>
+        </div>
+    </section>
+<section class="patient-review-content"><div class="container"><div class="patient-review-content-inner"><div class="section-title"><h3 class="section-title-h3-override">What to expect, from consultation to recovery</h3></div><p>Knowing the journey in advance helps you feel prepared. Here is how treatment at HairTreat usually moves forward.</p><ul class="clinic-focus-list"><li>Free consultation: You meet our specialist to talk about your hair loss, your goals and your questions.</li><li>Assessment and planning: The doctor checks your scalp and donor area, then explains the suitable method and a realistic expectation.</li><li>Your procedure: Your treatment is carried out by our specialist, with the plan agreed beforehand.</li><li>Aftercare guidance: You receive clear instructions on caring for your scalp and protecting your results during recovery.</li><li>Follow-up and growth: Shedding in the first weeks is normal. New growth usually begins around months 3 to 4, and the final result appears within 12 to 18 months.</li></ul></div></div></section>
+<section class="patient-review-content patient-review-doctor-section">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-5">
+                    <figure class="image-anime" style="margin:0;">
+                        <img src="images/expert-doctors/dr-sm-jakaria-hairtreat.jpg" alt="Dr. SM Jakaria, HairTreat hair transplant doctor" loading="lazy" style="width:100%;height:auto;border-radius:24px;">
+                    </figure>
+                    <div style="margin-top:14px;font-weight:600;"><strong>5+</strong> Years of Experience</div>
                 </div>
-                <div class="col-lg-6">
-                    <div class="appointment-form">
-                        <form action="#" method="POST" data-toggle="validator" data-whatsapp-number="8801805002681"
-                            data-service-name="Free Consultation - Patient Reviews" class="wow fadeInUp" onsubmit="return false;">
-                            <div class="row">
-                                <div class="form-group col-md-12 mb-4"><input type="text" name="full_name"
-                                        class="form-control" placeholder="Full Name" aria-label="Full Name" autocomplete="name" required>
-                                    <div class="help-block with-errors"></div>
-                                </div>
-                                <div class="form-group col-md-12 mb-4"><input type="tel" name="phone"
-                                        class="form-control" placeholder="Phone Number" aria-label="Phone Number" autocomplete="tel" required>
-                                    <div class="help-block with-errors"></div>
-                                </div>
-                                <div class="form-group col-md-12 mb-5"><input type="text" name="address"
-                                        class="form-control" placeholder="Address" aria-label="Address" autocomplete="street-address" required>
-                                    <div class="help-block with-errors"></div>
-                                </div>
-                                <div class="col-lg-12">
-                                    <div class="contact-form-btn"><button type="button" class="btn-default"
-                                            onclick="return redirectTreatmentWhatsapp(this);">submit</button>
-                                        <div class="h3 hidden" role="status" aria-live="polite"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </form>
+                <div class="col-lg-7">
+                    <div class="patient-review-doctor-details">
+                        <div class="section-title"><h3 class="section-title-h3-override">Meet your doctor</h3></div>
+                        <p><strong>Dr. SM Jakaria</strong></p>
+                        <p>Hair Transplant Doctor and Deputy Medical Director, HairTreat</p>
+                        <p>Dr. SM Jakaria has 5+ years of practical experience in hair restoration, skin, and trichology care. He focuses on safe treatment planning, natural hairline design, and patient-friendly consultations for people dealing with hair loss.</p>
+                        <ul class="clinic-focus-list"><li>MBBS from Dhaka and MCHT in Hair Transplant from India</li><li>DOC in Skin and VD</li><li>Fellowship in Trichology from India</li></ul>
+                        <div class="home-planning-actions"><a href="about/doctors-profile" class="btn-default">View Doctor's Profile</a></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!-- Consultation CTA End -->
+<section class="contact-real-transformation why-choose-hairtreat-section home-why-choose-list-section">
+        <div class="container">
+            <div class="case-study-entry">
+                <div class="real-transformation-box" style="margin-top: 0;">
+                    <h3 class="text-anime-style-3 section-title-h3-override" data-cursor="-opaque" style="font-size: 28px; margin-bottom: 24px;">Why choose HairTreat?</h3>
+                    <p>Choosing a clinic for your hair is a personal decision, and it should feel clear and safe. Here is what sets treatment at HairTreat apart.</p>
+                    <ul><li>Consultation-first approach</li><li>Personalized treatment planning</li><li>Natural-looking results</li><li>Modern equipment and professional aftercare</li><li>Two convenient chambers</li></ul>
+                    <div class="home-why-choose-action" style="margin-top: 30px; text-align: center;">
+                        <a href="book-appointment" class="btn-default">Book an Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Call for Appointment Section Start -->
+    <div class="call-for-appointment-section patient-reviews-docs-cta">
+        <div class="container">
+            <div class="appointment-banner-box">
+                <div class="row align-items-center">
+                    <div class="col-lg-3 col-md-4">
+                        <!-- Left side: empty image placeholder area -->
+                        <div class="appointment-banner-image-placeholder">
+                            <i class="fa-solid fa-user-doctor"></i>
+                            <img src="images/appintment-section.png" alt="Call for Appointment">
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-5">
+                        <!-- Middle content -->
+                        <div class="appointment-banner-info">
+                            <h3 class="appointment-banner-title">Ready to Start Your Own Hair Transplant Journey?</h3>
+                            <p class="patient-reviews-cta-description">Our patients started with a simple conversation, and you can too. Book a free consultation with our specialist to talk about your hair loss, your goals, and the treatment that suits you.</p>
+                            <div class="appointment-banner-phone">
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+8801805002681">(+88) 01805 002681</a>
+                            </div>
+                            <p class="appointment-banner-time">Prefer to talk first? Call us, 11 AM to 8 PM.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-3 text-lg-end text-md-end">
+                        <!-- Right side: red button -->
+                        <a href="book-appointment" class="btn-appointment-red">Book Free Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Call for Appointment Section End -->
+<section class="patient-review-content"><div class="container"><div class="section-title"><h2>FAQs about our reviews</h2></div><div class="faq-accordion" id="patientReviewsFaq"><div class="accordion-item"><h3 class="accordion-header" id="patientReviewQuestion1"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#patientReviewAnswer1" aria-expanded="true" aria-controls="patientReviewAnswer1">Are these patient reviews genuine?</button></h3><div id="patientReviewAnswer1" class="accordion-collapse collapse show" aria-labelledby="patientReviewQuestion1" data-bs-parent="#patientReviewsFaq"><div class="accordion-body"><p>Yes. The reviews and video testimonials on this page come from patients who were treated at HairTreat and shared their own experiences.</p></div></div></div><div class="accordion-item"><h3 class="accordion-header" id="patientReviewQuestion2"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patientReviewAnswer2" aria-expanded="false" aria-controls="patientReviewAnswer2">Will my results be the same as the patients in these reviews?</button></h3><div id="patientReviewAnswer2" class="accordion-collapse collapse" aria-labelledby="patientReviewQuestion2" data-bs-parent="#patientReviewsFaq"><div class="accordion-body"><p>Not necessarily. Results depend on your hair type, donor area, the method used and how well you follow aftercare. A consultation gives you a personalized idea of what to expect.</p></div></div></div><div class="accordion-item"><h3 class="accordion-header" id="patientReviewQuestion3"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patientReviewAnswer3" aria-expanded="false" aria-controls="patientReviewAnswer3">Who performs the hair transplant at HairTreat?</button></h3><div id="patientReviewAnswer3" class="accordion-collapse collapse" aria-labelledby="patientReviewQuestion3" data-bs-parent="#patientReviewsFaq"><div class="accordion-body"><p>Treatment is planned and carried out by Dr. SM Jakaria, a hair transplant doctor and deputy medical director at HairTreat.</p></div></div></div><div class="accordion-item"><h3 class="accordion-header" id="patientReviewQuestion4"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patientReviewAnswer4" aria-expanded="false" aria-controls="patientReviewAnswer4">Can I see before and after photos along with these reviews?</button></h3><div id="patientReviewAnswer4" class="accordion-collapse collapse" aria-labelledby="patientReviewQuestion4" data-bs-parent="#patientReviewsFaq"><div class="accordion-body"><p>Yes. Our Before and After page shows real patient photos with the procedure used and the time since surgery. It is a good place to see how reviews match actual results.</p></div></div></div><div class="accordion-item"><h3 class="accordion-header" id="patientReviewQuestion5"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patientReviewAnswer5" aria-expanded="false" aria-controls="patientReviewAnswer5">How can I book a free consultation after reading the reviews?</button></h3><div id="patientReviewAnswer5" class="accordion-collapse collapse" aria-labelledby="patientReviewQuestion5" data-bs-parent="#patientReviewsFaq"><div class="accordion-body"><p>Click &quot;Book Free Consultation&quot; on this page, or call (+88) 01805 002681. Our team will arrange a time that works for you.</p></div></div></div><div class="accordion-item"><h3 class="accordion-header" lang="bn" id="patientReviewQuestion6"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patientReviewAnswer6" aria-expanded="false" aria-controls="patientReviewAnswer6">রোগীদের এই রিভিউগুলো কি আসল?</button></h3><div lang="bn" id="patientReviewAnswer6" class="accordion-collapse collapse" aria-labelledby="patientReviewQuestion6" data-bs-parent="#patientReviewsFaq"><div class="accordion-body"><p>হ্যাঁ। এই পেজের রিভিউ এবং ভিডিও টেস্টিমোনিয়ালগুলো হেয়ারট্রিটে চিকিৎসা নেওয়া রোগীদের নিজেদের অভিজ্ঞতা।</p></div></div></div><div class="accordion-item"><h3 class="accordion-header" lang="bn" id="patientReviewQuestion7"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patientReviewAnswer7" aria-expanded="false" aria-controls="patientReviewAnswer7">রিভিউ দেখে ক্লিনিক বেছে নেওয়ার সময় কী খেয়াল রাখা উচিত?</button></h3><div lang="bn" id="patientReviewAnswer7" class="accordion-collapse collapse" aria-labelledby="patientReviewQuestion7" data-bs-parent="#patientReviewsFaq"><div class="accordion-body"><p>শুধু রিভিউ নয়, চিকিৎসকের যোগ্যতা, আগের রোগীদের বাস্তব ফলাফলের ছবি এবং পরামর্শের সময় চিকিৎসক কতটা মনোযোগ দিয়ে আপনার কথা শোনেন, এসবও দেখুন। এতে সঠিক সিদ্ধান্ত নেওয়া সহজ হয়।</p></div></div></div><div class="accordion-item"><h3 class="accordion-header" lang="bn" id="patientReviewQuestion8"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patientReviewAnswer8" aria-expanded="false" aria-controls="patientReviewAnswer8">রিভিউ-তে দেখা ফলাফল কি আমারও একই রকম হবে?</button></h3><div lang="bn" id="patientReviewAnswer8" class="accordion-collapse collapse" aria-labelledby="patientReviewQuestion8" data-bs-parent="#patientReviewsFaq"><div class="accordion-body"><p>প্রত্যেকের ফলাফল আলাদা হয়। আপনার চুলের ধরন, ডোনার এরিয়ার অবস্থা, ব্যবহৃত পদ্ধতি এবং অপারেশনের পরের যত্নের ওপর ফলাফল নির্ভর করে। পরামর্শের সময় চিকিৎসক আপনার জন্য বাস্তবসম্মত ধারণা দেবেন।</p></div></div></div><div class="accordion-item"><h3 class="accordion-header" lang="bn" id="patientReviewQuestion9"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patientReviewAnswer9" aria-expanded="false" aria-controls="patientReviewAnswer9">ঢাকার বাইরে থেকে কি হেয়ারট্রিটে চিকিৎসা নেওয়া যায়?</button></h3><div lang="bn" id="patientReviewAnswer9" class="accordion-collapse collapse" aria-labelledby="patientReviewQuestion9" data-bs-parent="#patientReviewsFaq"><div class="accordion-body"><p>হ্যাঁ। আমাদের চেম্বার আছে ঢাকার উত্তরায় এবং টাঙ্গাইলে। উত্তরার চেম্বারের নম্বর ০১৮০৫ ০০২৬৮১ এবং টাঙ্গাইল চেম্বারের নম্বর ০১৮০৫ ০০২৬৮৮। আসার আগে ফোন করে সময় ঠিক করে নিতে পারেন।</p></div></div></div><div class="accordion-item"><h3 class="accordion-header" lang="bn" id="patientReviewQuestion10"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#patientReviewAnswer10" aria-expanded="false" aria-controls="patientReviewAnswer10">ফ্রি কনসালটেশনে কী কী জানা যায়?</button></h3><div lang="bn" id="patientReviewAnswer10" class="accordion-collapse collapse" aria-labelledby="patientReviewQuestion10" data-bs-parent="#patientReviewsFaq"><div class="accordion-body"><p>আপনার চুল পড়ার ধরন, ডোনার এরিয়া এবং উপযুক্ত চিকিৎসা পদ্ধতি নিয়ে বিশেষজ্ঞ আলোচনা করেন। সম্ভাব্য ফলাফল এবং চুল গজানোর সময়সীমাও জানানো হয়।</p></div></div></div></div></div></section>
 
 
     <!-- Footer Main Start -->
