@@ -16881,9 +16881,15 @@ header.main-header .header-sticky.active{
         max-width: 220px;
     }
     .main-menu ul li.laser-hair-removal-menu > ul {
-        width: 160px;
-        min-width: 160px;
-        max-width: 160px;
+        width: 245px;
+        min-width: 245px;
+        max-width: 245px;
+    }
+    .main-menu ul li.laser-hair-removal-menu > ul > li > a {
+        display: block;
+        white-space: normal;
+        overflow-wrap: break-word;
+        line-height: 1.5;
     }
 }
 
