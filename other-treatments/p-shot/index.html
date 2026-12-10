@@ -30,7 +30,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-    <meta name="robots" content="noindex, nofollow">
+    <meta name="robots" content="index, follow">
 
     <script data-clean-url-script>
 
@@ -40,7 +40,7 @@
 
             if (window.location.pathname.endsWith('/p-shot.html')) {
 
-                var target = window.location.pathname.replace(/(?:treatments\/)?p-shot\.html$/, cleanPath);
+                var target = window.location.pathname.replace(/(?:other-treatments\/)?p-shot\.html$/, cleanPath);
 
                 window.history.replaceState(null, '', target + window.location.search + window.location.hash);
 
@@ -60,19 +60,22 @@
 
     </script>
 
-    <title>P Shot - HairTreat Clinic</title>
+    <title>P-Shot Therapy in Bangladesh | HairTreat</title>
     <link rel="canonical" href="https://hairtreat.com.bd/other-treatments/p-shot">
     <meta name="description"
-        content="P-Shot treatment at HairTreat Clinic in Dhaka for male wellness and confidence, with PRP-based care, specialist consultation, procedure guidance, and recovery support.">
-    <meta property="og:title" content="">
-    <meta property="og:description" content="">
-    <meta property="og:image" content="">
+        content="Considering P-Shot therapy in Bangladesh? HairTreat offers doctor-led PRP consultation, private sessions, and honest guidance in Uttara, Dhaka.">
+    <meta property="og:title" content="P-Shot Therapy in Bangladesh | HairTreat">
+    <meta property="og:description"
+        content="Considering P-Shot therapy in Bangladesh? HairTreat offers doctor-led PRP consultation, private sessions, and honest guidance in Uttara, Dhaka.">
+    <meta property="og:image" content="https://hairtreat.com.bd/images/p-shot%20hero%20images.png">
     <meta property="og:url" content="https://hairtreat.com.bd/other-treatments/p-shot">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="">
-    <meta name="twitter:description" content="">
-    <meta name="twitter:image" content="">
+    <meta name="twitter:title" content="P-Shot Therapy in Bangladesh | HairTreat">
+    <meta name="twitter:description"
+        content= "Considering P-Shot therapy in Bangladesh? HairTreat offers doctor-led PRP consultation, private sessions, and honest guidance in Uttara, Dhaka.">
+    <meta name="twitter:image" content="https://hairtreat.com.bd/images/p-shot%20hero%20images.png">
     <meta name="author" content="hairtreat.com.bd/">
+
     <link rel="icon" type="image/svg+xml" href="images/favicon/hairtreat-favicon.svg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -98,7 +101,8 @@
 
     <link href="css/custom.css?v=breadcrumb-style-20261020-2" rel="stylesheet" media="screen">
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5SDWQWJSN2"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5SDWQWJSN2">
+</script>
 
     <script>
 
@@ -112,20 +116,261 @@
 
     </script>
 
+    <style>
+        .facial-section {
+            padding: 36px 0 0
+        }
+
+        .facial-section ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px 24px
+        }
+
+        .facial-section li {
+            position: relative;
+            padding-left: 26px
+        }
+
+        .facial-section li:before {
+            content: "\2713";
+            position: absolute;
+            left: 0;
+            color: var(--accent-color)
+        }
+
+        .facial-cards {
+            margin-top: 25px
+        }
+
+        .facial-area-card .image-anime {
+            display: block;
+            position: relative;
+            aspect-ratio: 3/2
+        }
+
+        .facial-table-wrap {
+            overflow-x: auto
+        }
+
+        .facial-table {
+            width: 100%;
+            border-collapse: collapse
+        }
+
+        .facial-table th,
+        .facial-table td {
+            padding: 14px;
+            border: 1px solid #481e0b33;
+            text-align: left;
+            font-weight: 400
+        }
+
+        .facial-table th {
+            background: var(--accent-color);
+            color: #fff
+        }
+
+        .facial-cta {
+            margin-top: 25px
+        }
+
+        @media(max-width:767px) {
+
+            .facial-section ul,
+            .facial-process-grid {
+                grid-template-columns: 1fr
+            }
+        }
+    </style>
+    <style>
+        .template-image-placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            background: var(--primary-color);
+            color: rgba(255, 255, 255, .08);
+            font-size: clamp(24px, 3vw, 44px);
+            font-weight: 600;
+            line-height: 1;
+            text-align: center
+        }
+
+        .intro-template-placeholder {
+            aspect-ratio: 464/394;
+            border-radius: 20px
+        }
+
+        .why-template-placeholder {
+            aspect-ratio: 264/408;
+            border-radius: 20px
+        }
+
+        .facial-hair-template-breadcrumb {
+            background-color: var(--primary-color);
+            background-image: url('images/page-header-bg.svg') !important;
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: 100% auto
+        }
+
+        .facial-hair-template-breadcrumb .page-header-box {
+            position: relative;
+            z-index: 1
+        }
+    </style>
+    <style>
+        .facial-cost-section ul {
+            display: grid;
+            gap: 14px;
+            margin-top: 20px;
+            padding-left: 0;
+            list-style: none
+        }
+
+        .facial-cost-section li {
+            padding: 14px 18px;
+            border: 1px solid rgba(72, 30, 11, .12);
+            border-radius: 12px;
+            background: #fff
+        }
+
+        .facial-cost-section li strong {
+            display: inline-block;
+            margin-right: 8px
+        }
+
+        .facial-areas-action {
+            padding: 10px 0 20px;
+            margin-top: 5px
+        }
+
+        .facial-before-section .service-enhance-item-content {
+            width: 100%
+        }
+
+        .facial-before-section .service-enhance-item-content p {
+            margin: 0
+        }
+
+        .facial-aftercare-section .service-achieve-list {
+            grid-template-columns: repeat(3, minmax(0, 1fr))
+        }
+
+        .facial-aftercare-section .how-work-step-item {
+            align-items: flex-start
+        }
+
+        .facial-aftercare-section .icon-box {
+            display: flex;
+            align-items: center;
+            justify-content: center
+        }
+
+        .facial-aftercare-section .icon-box span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: var(--accent-color);
+            color: #fff;
+            font-weight: 700
+        }
+
+        .facial-aftercare-section .how-work-step-content p {
+            margin: 0
+        }
+
+        .hair-exosome-why-choose-section {
+            background: none !important
+        }
+
+        .hair-exosome-why-choose-section .why-choose-image {
+            flex: 0 0 100% !important;
+            width: 100% !important
+        }
+
+        .hair-exosome-why-choose-section .why-choose-images {
+            display: block;
+            width: 100%;
+            max-width: 430px;
+            margin-left: 0;
+            margin-right: auto;
+            padding: 0
+        }
+
+        .hair-exosome-why-choose-section .why-choose-images::before {
+            display: none
+        }
+
+        .hair-exosome-why-choose-section .why-choose-image figure,
+        .hair-exosome-why-choose-section .why-choose-image img {
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            border-radius: 30px
+        }
+
+        .hair-exosome-why-choose-section .why-choose-image img {
+            display: block;
+            object-fit: cover;
+            object-position: center top
+        }
+
+        @media(max-width:991px) {
+            .facial-aftercare-section .service-achieve-list {
+                grid-template-columns: repeat(2, minmax(0, 1fr))
+            }
+        }
+
+        @media(max-width:767px) {
+            .facial-aftercare-section .service-achieve-list {
+                grid-template-columns: 1fr
+            }
+
+            .hair-exosome-step-process-section .female-process-name::before {
+                content: 'Treatment Stage'
+            }
+
+            .hair-exosome-why-choose-section .why-choose-image figure,
+            .hair-exosome-why-choose-section .why-choose-image img {
+                border-radius: 20px
+            }
+        }
+    </style>
+    <link href="css/p-shot.css?v=20261210-2" rel="stylesheet">
 </head>
+
+<style>
+    .facial-hair-template-breadcrumb {
+        background-image: url('images/p-shot%20hero%20images.png') !important;
+        background-position: center center;
+        background-size: cover;
+    }
+</style>
 
 <body>
     <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T8DQC2XQ" height="0" width="0"
-            style="display:none;visibility:hidden"></iframe></noscript>
+    <noscript>
+<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T8DQC2XQ" height="0" width="0"
+            style="display:none;visibility:hidden">
+</iframe>
+</noscript>
     <!-- End Google Tag Manager (noscript) -->
     <div class="preloader">
 
         <div class="loading-container">
 
-            <div class="loading"></div>
+            <div class="loading">
+</div>
 
-            <div id="loading-icon"><img src="images/loader.svg" alt=""></div>
+            <div id="loading-icon">
+<img src="images/loader.svg" alt="">
+</div>
 
         </div>
 
@@ -147,7 +392,9 @@
                     <div class="collapse navbar-collapse main-menu">
                         <div class="nav-menu-wrapper">
                             <ul class="navbar-nav ms-auto" id="menu">
-                                <li class="nav-item"><a class="nav-link" href="./">Home</a></li>
+                                <li class="nav-item">
+<a class="nav-link" href="./">Home</a>
+</li>
                                 <li class="nav-item submenu treatments-menu">
                                     <a class="nav-link" href="hair-transplant">
                                         Hair Transplant
@@ -184,9 +431,11 @@
                                                         DHI
                                                     </a>
                                                 </li>
-                                                <li class="nav-item"><a class="nav-link"
+                                                <li class="nav-item">
+<a class="nav-link"
                                                         href="hair-transplant/method/fut-hair-transplant">FUT Hair
-                                                        Transplant</a></li>
+                                                        Transplant</a>
+</li>
                                             </ul>
                                         </li>
 
@@ -215,48 +464,79 @@
                                         </li>
                                     </ul>
                                 </li>
-                                <li class="nav-item submenu transplant-menu"><a class="nav-link"
+                                <li class="nav-item submenu transplant-menu">
+<a class="nav-link"
                                         href="other-treatments">Other Treatments</a>
                                     <ul>
-                                        <li class="nav-item submenu laser-hair-removal-menu"><a class="nav-link"
+                                        <li class="nav-item submenu laser-hair-removal-menu">
+<a class="nav-link"
                                                 href="other-treatments/laser-hair-removal">Laser Hair Removal</a>
                                             <ul>
-                                                <li class="nav-item"><a class="nav-link"
+                                                <li class="nav-item">
+<a class="nav-link"
                                                         href="other-treatments/laser-hair-removal/facial-hair">Facial
-                                                        Hair</a></li>
+                                                        Hair</a>
+</li>
                                             </ul>
                                         </li>
-                                        <li class="nav-item"><a class="nav-link" href="other-treatments/hair-exosome-treatment">Hair Exosome Treatment</a></li>
-<li class="nav-item"><a class="nav-link"
-                                                href="other-treatments/p-shot">P-Shot</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="other-treatments/hair-prp">Hair
-                                                PRP</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="other-treatments/gfc-prp">GFC
-                                                PRP</a></li>
+                                        <li class="nav-item">
+<a class="nav-link" href="other-treatments/hair-exosome-treatment">Hair Exosome Treatment</a>
+</li>
+<li class="nav-item">
+<a class="nav-link"
+                                                href="other-treatments/p-shot">P-Shot</a>
+</li>
+                                        <li class="nav-item">
+<a class="nav-link" href="other-treatments/hair-prp">Hair
+                                                PRP</a>
+</li>
+                                        <li class="nav-item">
+<a class="nav-link" href="other-treatments/gfc-prp">GFC
+                                                PRP</a>
+</li>
                                     </ul>
                                 </li>
-                                <li class="nav-item"><a class="nav-link" href="blog">Blog</a></li>
+                                <li class="nav-item">
+<a class="nav-link" href="blog">Blog</a>
+</li>
                                 <li class="nav-item submenu results-menu">
                                     <a class="nav-link" href="results">Results</a>
                                     <ul>
-                                        <li class="nav-item"><a class="nav-link" href="results/before-and-after">Before and After</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="results/patient-reviews">Patient Reviews</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="results/patient-stories">Patient Stories</a></li>
+                                        <li class="nav-item">
+<a class="nav-link" href="results/before-and-after">Before and After</a>
+</li>
+                                        <li class="nav-item">
+<a class="nav-link" href="results/patient-reviews">Patient Reviews</a>
+</li>
+                                        <li class="nav-item">
+<a class="nav-link" href="results/patient-stories">Patient Stories</a>
+</li>
                                     </ul>
                                 </li>
                                 <li class="nav-item submenu about-menu">
                                     <a class="nav-link" href="about">About us</a>
                                     <ul>
-                                        <li class="nav-item"><a class="nav-link" href="about/doctors-profile">Doctor's Profile</a></li>
-                                        <li class="nav-item"><a class="nav-link"
-                                                href="about/hair-transplant-cost">Price &amp; Packages</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="about/hours-and-location">Hours
-                                                &amp; Locations</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="about/awards-achievement">Awards
-                                                & Achievement</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="about/certifications">Certifications</a></li>
+                                        <li class="nav-item">
+<a class="nav-link" href="about/doctors-profile">Doctor's Profile</a>
+</li>
+                                        <li class="nav-item">
+<a class="nav-link"
+                                                href="about/hair-transplant-cost">Price &amp; Packages</a>
+</li>
+                                        <li class="nav-item">
+<a class="nav-link" href="about/hours-and-location">Hours
+                                                &amp; Locations</a>
+</li>
+                                        <li class="nav-item">
+<a class="nav-link" href="about/awards-achievement">Awards
+                                                & Achievement</a>
+</li>
+                                        <li class="nav-item">
+<a class="nav-link" href="about/certifications">Certifications</a>
+</li>
 
-                                        <li class="nav-item"><a class="nav-link" href="about/contact-us">Contact us</a>
+                                        <li class="nav-item">
+<a class="nav-link" href="about/contact-us">Contact us</a>
                                         </li>
                                     </ul>
                                 </li>
@@ -265,8 +545,10 @@
 
                         <div class="header-contact-btn">
 
-                            <a href="tel:+8801805002681" class="header-contact-now"><i
-                                    class="fa-solid fa-phone"></i>(+88) 01805 002681</a>
+                            <a href="tel:+8801805002681" class="header-contact-now">
+<i
+                                    class="fa-solid fa-phone">
+</i>(+88) 01805 002681</a>
 
                             <a href="book-appointment" class="btn-default">Get an Appointment</a>
 
@@ -274,19 +556,25 @@
 
                     </div>
 
-                    <div class="navbar-toggle"></div>
+                    <div class="navbar-toggle">
+</div>
 
                 </div>
 
             </nav>
 
-            <div class="responsive-menu"></div>
+            <div class="responsive-menu">
+</div>
 
         </div>
 
     </header>
 
-    <div class="page-header page-header-treatment-image bg-section dark-section">
+    <!-- Page Service Single End -->
+
+    <div class="page-header bg-section dark-section facial-hair-template-breadcrumb" role="img"
+        aria-label="P-Shot Therapy in Bangladesh"
+        style=" height: 225px; min-height: 225px; padding: 0;">
 
         <div class="container">
 
@@ -296,14 +584,18 @@
 
                     <div class="page-header-box">
 
-                        <h1 class="text-anime-style-3" data-cursor="-opaque">P Shot Treatment</h1>
+                        <span class="page-header-title text-anime-style-3" data-cursor="-opaque">P-Shot Therapy</span>
 
                         <nav class="wow fadeInUp">
 
                             <ol class="breadcrumb">
-                                <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                <li class="breadcrumb-item"><a href="other-treatments">Other Treatments</a></li>
-                                <li class="breadcrumb-item active" aria-current="page">P-Shot</li>
+                                <li class="breadcrumb-item">
+<a href="./">Home</a>
+</li>
+                                <li class="breadcrumb-item">
+<a href="other-treatments">Other Treatments</a>
+</li>
+                                <li class="breadcrumb-item active" aria-current="page">P-Shot Therapy</li>
                             </ol>
 
                         </nav>
@@ -320,996 +612,694 @@
 
     <!-- Named treatment destinations used by the Treatments menu and home treatment cards. -->
 
-    <span id="hair-transplant-treatment" aria-hidden="true"></span>
+    <span id="hair-transplant-treatment" aria-hidden="true">
+</span>
 
-    <span id="hair-line-correction" aria-hidden="true"></span>
+    <span id="hair-line-correction" aria-hidden="true">
+</span>
 
 
 
-    <!-- Page Service Single Start -->
+    <main class="page-service-single laser-hair-removal-page-service facial-hair-page pshot-page">
+<div class="container">
+<div class="service-single-content laser-hair-removal-content">
+<div class="laser-hair-removal-intro-layout">
+<div class="page-single-image">
+<figure class="image-anime">
+<img src="images/p-shot%20hero%20images.png" alt="P-Shot therapy in Bangladesh at HairTreat">
+</figure>
+</div>
+<div class="laser-hair-removal-intro-content">
+<h1 class="text-anime-style-3">P-Shot therapy in Bangladesh | HairTreat</h1>
+<p>Many men quietly live with weaker erections, reduced sensitivity, or a loss of confidence in the bedroom, yet very few feel comfortable talking about it. Tablets help some people, but they do not suit everyone, and some men would like to explore other options with a doctor first.</p>
+<p>
+<strong>HairTreat</strong>&nbsp;offers a private, doctor-led consultation and <strong>P-Shot therapy in Bangladesh</strong>&nbsp;at our clinic in Uttara, Dhaka. The P-Shot, also called the Priapus Shot, uses platelet-rich plasma (PRP) prepared from your own blood and injected into the penis. It is a non-surgical procedure with no cuts and no stitches, and most visits are short.</p>
+<div class="facial-cta">
+<a class="btn-default" href="https://wa.me/8801805002681?text=Hello%2C%20I%20want%20to%20know%20more%20about%20P-Shot%20therapy." target="_blank" rel="noopener noreferrer">Book a Private Consultation</a>
+</div>
+</div>
+</div>
+<section class="pt-5 pb-3 pricing-table-section female-pricing-section laser-pricing-section pshot-overview">
+<div class="female-pricing-intro">
+<div class="row align-items-center g-4">
+<div class="col-lg-12">
+<h2 class="female-pricing-heading text-anime-style-3" data-cursor="-opaque">What is P-Shot therapy?</h2>
+<p>The P-Shot, short for Priapus Shot, is a form of PRP therapy applied to the penis. It uses concentrated plasma from your own blood, and its use for sexual health is still experimental.</p>
+<ul>
+<li>
+<strong>How it is made:</strong>&nbsp;a small blood sample is taken from your arm and spun in a centrifuge, which separates and concentrates the platelets.</li>
+<li>
+<strong>What platelets carry:</strong>&nbsp;growth factors, natural proteins involved in tissue repair and in forming new blood vessels.</li>
+<li>
+<strong>How it is given:</strong>&nbsp;the concentrated plasma is injected into selected areas of the penis.</li>
+<li>
+<strong>The idea behind it:</strong>&nbsp;these growth factors may support healthier tissue and better blood flow, both of which matter for erections.</li>
+<li>
+<strong>Your own blood:</strong>&nbsp;the plasma comes from your own body, so no donor material is involved.</li>
+<li>
+<strong>The science so far:</strong>&nbsp;PRP is well established for conditions such as sports injuries, but studies on sexual health are small, preparation methods differ between clinics, and results are inconsistent.</li>
+<li>
+<strong>Our approach:</strong>&nbsp;our doctor explains this plainly before you decide anything.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<div class="service-enhance-box laser-side-effects-section pshot-benefits">
+<h3 class="text-anime-style-3" data-cursor="-opaque">Possible benefits of P-Shot therapy</h3>
+<p>Responses differ from one man to the next. Some notice a change, and some do not. Here is what people hope the treatment may offer:</p>
+<div class="service-enhance-item-list">
+<div class="service-enhance-item wow fadeInUp">
+<div class="service-enhance-item-content">
+<p>
+<strong>Support for erection quality:</strong>&nbsp;a few small studies report short-term gains in erectile function scores for men with mild to moderate difficulty, although the evidence is limited and larger trials are still needed.</p>
+</div>
+</div>
+<div class="service-enhance-item wow fadeInUp">
+<div class="service-enhance-item-content">
+<p>
+<strong>Non-surgical approach:</strong>&nbsp;there are no incisions, no stitches, and no hospital stay.</p>
+</div>
+</div>
+<div class="service-enhance-item wow fadeInUp">
+<div class="service-enhance-item-content">
+<p>
+<strong>Made from your own blood:</strong>&nbsp;the injected plasma is yours, so there is no donor product involved.</p>
+</div>
+</div>
+<div class="service-enhance-item wow fadeInUp">
+<div class="service-enhance-item-content">
+<p>
+<strong>Minimal downtime:</strong>&nbsp;most men return to normal routines quickly.</p>
+</div>
+</div>
+<div class="service-enhance-item wow fadeInUp">
+<div class="service-enhance-item-content">
+<p>
+<strong>A complement to other care:</strong>&nbsp;your doctor may discuss it alongside lifestyle changes or medicines you already use.</p>
+</div>
+</div>
+</div>
+</div>
+<section class="contact-real-transformation laser-hair-removal-need-section ">
+<div class="container">
+<div class="case-study-entry">
+<div class="real-transformation-box">
+<h3 class="text-anime-style-3" data-cursor="-opaque">Who may be a good candidate for the P-Shot?</h3>
+<p>The P-Shot is only offered to adult men after a medical review. You may be suitable if you:</p>
+<ul>
+<li>Have mild to moderate difficulty with erections or sexual confidence.</li>
+<li>Want to explore a non-surgical option, or prefer not to depend only on tablets.</li>
+<li>Are in reasonably good general health.</li>
+<li>Understand that the treatment is experimental and may not work for you.</li>
+<li>Have already checked for common underlying causes such as diabetes, high blood pressure, heart disease, or hormone problems.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="contact-real-transformation laser-hair-removal-need-section ">
+<div class="container">
+<div class="case-study-entry">
+<div class="real-transformation-box">
+<h3 class="text-anime-style-3" data-cursor="-opaque">When we may advise against it</h3>
+<p>The following do not always rule out treatment, but your doctor must review them first:</p>
+<ul>
+<li>An active infection in or near the genital area.</li>
+<li>A blood or platelet disorder, or regular use of blood-thinning medicine.</li>
+<li>Cancer, or a serious illness that is currently under treatment.</li>
+<li>Severe erectile problems linked to advanced nerve or blood-vessel damage, where a different approach is usually more suitable.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-    <div class="page-service-single p-shot-page-service">
+<section class="pt-5 pb-3 pricing-card-section female-process-section laser-removal-process-section hair-exosome-step-process-section">
+<div class="female-process-intro">
+<h3 class="female-process-heading text-anime-style-3" data-cursor="-opaque">HairTreat step-by-step P-Shot process</h3>
+<p>The visit is private and unhurried. Most people go home the same day.</p>
+</div>
+<div class="female-process-table wow fadeInUp" role="table" aria-label="P-Shot treatment process">
+<div class="female-process-table-header" role="row">
+<span role="columnheader">Step</span>
+<span role="columnheader">Treatment Stage</span>
+<span role="columnheader">What Happens</span>
+</div>
+<div class="female-process-row" role="row">
+<div class="female-process-step" role="cell">
+<span>1</span>
+</div>
+<p class="female-process-name" role="cell">Consultation and medical review</p>
+<p class="female-process-description" role="cell">&nbsp;the doctor listens to your concerns, reviews your health history and medicines, and explains the benefits, limits, and risks of the P-Shot.</p>
+</div>
+<div class="female-process-row" role="row">
+<div class="female-process-step" role="cell">
+<span>2</span>
+</div>
+<p class="female-process-name" role="cell">Blood sample</p>
+<p class="female-process-description" role="cell">&nbsp;a small amount of blood is drawn from your arm, much like a routine blood test.</p>
+</div>
+<div class="female-process-row" role="row">
+<div class="female-process-step" role="cell">
+<span>3</span>
+</div>
+<p class="female-process-name" role="cell">PRP preparation</p>
+<p class="female-process-description" role="cell">&nbsp;the sample is placed in a centrifuge, which concentrates the platelets into plasma.</p>
+</div>
+<div class="female-process-row" role="row">
+<div class="female-process-step" role="cell">
+<span>4</span>
+</div>
+<p class="female-process-name" role="cell">Comfort measures</p>
+<p class="female-process-description" role="cell">&nbsp;a numbing cream or local anesthetic is used so the injection is as comfortable as possible.</p>
+</div>
+<div class="female-process-row" role="row">
+<div class="female-process-step" role="cell">
+<span>5</span>
+</div>
+<p class="female-process-name" role="cell">PRP injection</p>
+<p class="female-process-description" role="cell">&nbsp;the plasma is injected with a fine needle into the areas the doctor has planned.</p>
+</div>
+<div class="female-process-row" role="row">
+<div class="female-process-step" role="cell">
+<span>6</span>
+</div>
+<p class="female-process-name" role="cell">Aftercare and follow-up</p>
+<p class="female-process-description" role="cell">&nbsp;you receive clear written or verbal instructions and a schedule for any further sessions.</p>
+</div>
+</div>
+<div class="female-process-action text-center">
+<div class="facial-cta">
+<a class="btn-default" href="https://wa.me/8801805002681?text=Hello%2C%20I%20want%20to%20know%20more%20about%20P-Shot%20therapy." target="_blank" rel="noopener noreferrer">Call Us for Details</a>
+</div>
+</div>
+</section>
+<section class="contact-real-transformation laser-hair-removal-need-section facial-aftercare-section">
+<div class="container">
+<div class="case-study-entry">
+<div class="real-transformation-box">
+<h3 class="text-anime-style-3" data-cursor="-opaque">Recovery, aftercare, and results timeline</h3>
+<p>Downtime is minimal, and most men resume everyday activities quickly. A few simple habits help the area settle:</p>
+<ul>
+<li>Keep the area clean and avoid scratching or rubbing it.</li>
+<li>Skip strenuous exercise for the first day or two.</li>
+<li>Follow your doctor&#39;s advice on when to resume sexual activity.</li>
+<li>Avoid smoking, which affects blood flow and healing.</li>
+<li>Attend your follow-up visit so the doctor can review how you are responding.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="contact-real-transformation laser-hair-removal-need-section ">
+<div class="container">
+<div class="case-study-entry">
+<div class="real-transformation-box">
+<h3 class="text-anime-style-3" data-cursor="-opaque">When might results appear?</h3>
+<p>There is no reliable timetable. Some men notice a difference within weeks, others need several sessions and a few months, and some see no change at all. Where studies do report improvement, it tends to be short-term, lasting up to about six months, so the effect should not be treated as permanent.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="contact-real-transformation laser-hair-removal-need-section ">
+<div class="container">
+<div class="case-study-entry">
+<div class="real-transformation-box">
+<h3 class="text-anime-style-3" data-cursor="-opaque">Safety and possible side effects</h3>
+<p>Because PRP is made from your own blood, the procedure is generally regarded as low risk when it is carried out by trained professionals with sterile equipment. Side effects are usually mild and short-lived:</p>
+<ul>
+<li>
+<strong>Bruising or discoloration</strong>&nbsp;(red, purple, or brownish) at the injection sites.</li>
+<li>
+<strong>Mild swelling or redness</strong>&nbsp;for a few days.</li>
+<li>
+<strong>Soreness or tenderness</strong>&nbsp;where the needle was placed.</li>
+<li>
+<strong>Slight bleeding</strong>&nbsp;at the needle points.</li>
+<li>
+<strong>Rare complications</strong>&nbsp;such as infection, scarring, or a reaction to the numbing agent.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="contact-real-transformation laser-hair-removal-need-section ">
+<div class="container">
+<div class="case-study-entry">
+<div class="real-transformation-box">
+<h3 class="text-anime-style-3" data-cursor="-opaque">P-Shot cost in Bangladesh</h3>
+<p>HairTreat gives a personalized estimate after your consultation, so you know the full cost before you commit. You can also check our <a href="about/hair-transplant-cost">price and packages</a>&nbsp;page or call us directly. Be cautious of very low prices or any clinic that guarantees results, because neither is a sign of safe, honest care. The price depends on your treatment plan rather than a fixed rate. The main factors are:</p>
+<ul>
+<li>The quality of the PRP preparation kit and equipment used.</li>
+<li>The number of sessions your doctor recommends.</li>
+<li>Any tests or assessments needed beforehand.</li>
+<li>Whether the P-Shot is combined with other care.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="why-choose-us female-hair-transplant-why-choose-section laser-hair-removal-why-choose-section hair-exosome-why-choose-section">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-lg-5">
+<div class="why-choose-images">
+<div class="why-choose-image img-1">
+<figure class="image-anime">
+<img src="images/p-shot.jpg.jpeg" alt="Choose HairTreat for P-Shot therapy in Bangladesh" loading="lazy">
+</figure>
+</div>
+</div>
+</div>
+<div class="col-lg-7">
+<div class="why-choose-content">
+<h3 class="female-why-choose-heading text-anime-style-3" data-cursor="-opaque">Why choose HairTreat for P-Shot therapy in Bangladesh</h3>
+<p>HairTreat is built around careful assessment, not one-size-fits-all sessions. Our team already works with PRP-based procedures such as <a href="other-treatments/hair-prp">Hair PRP</a>&nbsp;and <a href="other-treatments/gfc-prp">GFC PRP</a>, and you can read more about our <a href="about/doctors-profile">doctor&#39;s profile</a>&nbsp;before you visit.</p>
+<ul class="female-why-choose-points wow fadeInUp">
+<li>A doctor-led assessment before any treatment is planned.</li>
+<li>A private, discreet setting where your details stay confidential.</li>
+<li>Honest advice about the evidence, including when the P-Shot is not the right choice.</li>
+<li>Hygienic procedures with clear aftercare and follow-up support.</li>
+<li><span>A convenient clinic in Uttara, Dhaka, open from 11 AM to 8 PM. See our <a href="about/hours-and-location">hours and location</a>&nbsp;page for directions.</span></li>
+</ul>
+<div class="female-why-choose-action">
+<div class="facial-cta">
+<a class="btn-default" href="https://wa.me/8801805002681?text=Hello%2C%20I%20want%20to%20know%20more%20about%20P-Shot%20therapy." target="_blank" rel="noopener noreferrer">Consult Now</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="page-single-faqs laser-hair-removal-faq-section">
+<div class="section-title">
+<h2 class="text-anime-style-3" data-cursor="-opaque">FAQs about P-Shot therapy in Bangladesh</h2>
+</div>
+<div class="faq-accordion" id="pshotFaqAccordion">
+<div class="accordion-item">
+<h3 class="accordion-header" id="pshotFaqHeading1">
+<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#pshotFaqCollapse1" aria-expanded="true" aria-controls="pshotFaqCollapse1">What is P-Shot therapy?</button>
+</h3>
+<div id="pshotFaqCollapse1" class="accordion-collapse collapse show" aria-labelledby="pshotFaqHeading1" data-bs-parent="#pshotFaqAccordion">
+<div class="accordion-body">
+<p>It is an experimental treatment in which platelet-rich plasma, prepared from your own blood, is injected into the penis to support tissue health and blood flow.</p>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="pshotFaqHeading2">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pshotFaqCollapse2" aria-expanded="false" aria-controls="pshotFaqCollapse2">Does the P-Shot really work?</button>
+</h3>
+<div id="pshotFaqCollapse2" class="accordion-collapse collapse" aria-labelledby="pshotFaqHeading2" data-bs-parent="#pshotFaqAccordion">
+<div class="accordion-body">
+<p>The evidence is limited and mixed. Some small studies report short-term improvement in erectile function, while major medical centers say there is not enough research to confirm the benefits. That is why we explain the uncertainty before treatment.</p>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="pshotFaqHeading3">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pshotFaqCollapse3" aria-expanded="false" aria-controls="pshotFaqCollapse3">Is the P-Shot painful?</button>
+</h3>
+<div id="pshotFaqCollapse3" class="accordion-collapse collapse" aria-labelledby="pshotFaqHeading3" data-bs-parent="#pshotFaqAccordion">
+<div class="accordion-body">
+<p>A numbing cream or local anaesthetic is used. Most men feel pressure or mild discomfort, which may increase slightly as the numbing wears off.</p>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="pshotFaqHeading4">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pshotFaqCollapse4" aria-expanded="false" aria-controls="pshotFaqCollapse4">How many sessions are needed?</button>
+</h3>
+<div id="pshotFaqCollapse4" class="accordion-collapse collapse" aria-labelledby="pshotFaqHeading4" data-bs-parent="#pshotFaqAccordion">
+<div class="accordion-body">
+<p>There is no proven standard. Your doctor will suggest a plan based on your health and goals, and you should only continue if you feel it is helping.</p>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="pshotFaqHeading5">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pshotFaqCollapse5" aria-expanded="false" aria-controls="pshotFaqCollapse5">How long do the effects last?</button>
+</h3>
+<div id="pshotFaqCollapse5" class="accordion-collapse collapse" aria-labelledby="pshotFaqHeading5" data-bs-parent="#pshotFaqAccordion">
+<div class="accordion-body">
+<p>When improvement is reported, it is usually short-term, up to about six months in some studies. Effects are not permanent, and results differ between individuals.</p>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="pshotFaqHeading6">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pshotFaqCollapse6" aria-expanded="false" aria-controls="pshotFaqCollapse6">Is P-Shot therapy safe?</button>
+</h3>
+<div id="pshotFaqCollapse6" class="accordion-collapse collapse" aria-labelledby="pshotFaqHeading6" data-bs-parent="#pshotFaqAccordion">
+<div class="accordion-body">
+<p>When performed by qualified professionals with sterile equipment, it is generally considered low risk. Temporary bruising, swelling, and soreness are the most common effects, and infection is rare.</p>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="pshotFaqHeading7">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pshotFaqCollapse7" aria-expanded="false" aria-controls="pshotFaqCollapse7">Can the P-Shot increase penis size?</button>
+</h3>
+<div id="pshotFaqCollapse7" class="accordion-collapse collapse" aria-labelledby="pshotFaqHeading7" data-bs-parent="#pshotFaqAccordion">
+<div class="accordion-body">
+<p>There is no scientific evidence that it does, and HairTreat does not promise any change in size.</p>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="pshotFaqHeading8">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pshotFaqCollapse8" aria-expanded="false" aria-controls="pshotFaqCollapse8">How much does P-Shot therapy cost in Bangladesh?</button>
+</h3>
+<div id="pshotFaqCollapse8" class="accordion-collapse collapse" aria-labelledby="pshotFaqHeading8" data-bs-parent="#pshotFaqAccordion">
+<div class="accordion-body">
+<p>The cost depends on the number of sessions and the preparation used. HairTreat shares a personalized estimate after your consultation.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+    <section class="treatment-page-booking-wrap">
 
+        <!-- page Book Appointment Start -->
+        <div class="page-book-appointment treatment-skin-analysis-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="our-appointment-content">
+                            <div class="section-title">
+                                <h3 class="wow fadeInUp">appointment</h3>
+                                <h2 class="text-anime-style-3" data-cursor="-opaque">Book Your Private P-Shot Consultation</h2>
+                                <p class="wow fadeInUp" data-wow-delay="0.2s">Considering P-Shot therapy? Fill out the form to request a private consultation at HairTreat. Our doctor will review your concerns and medical history, explain the evidence and limitations, and discuss suitability, costs, and aftercare.</p>
+                            </div>
+                            <div class="appointment-content-body">
+                                <div class="appointment-item wow fadeInUp" data-wow-delay="0.2s">
+                                    <div class="icon-box">
+                                        <img src="images/icon-appointment-item-1.svg" alt="">
+                                    </div>
+                                    <div class="appointment-item-content">
+                                        <h3>P-Shot Consultation</h3>
+                                        <p>
+<a href="tel:+8801805002681">+8801805002681</a>
+</p>
+                                    </div>
+                                </div>
+                                <div class="appointment-item wow fadeInUp" data-wow-delay="0.4s">
+                                    <div class="icon-box">
+                                        <img src="images/icon-appointment-item-2.svg" alt="">
+                                    </div>
+                                    <div class="appointment-item-content">
+                                        <p>11 AM to 8 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="appointment-form">
+                            <form action="#" method="POST" data-toggle="validator" data-whatsapp-number="8801805002681"
+                                data-service-name="P-Shot Therapy" class="wow fadeInUp"
+                                onsubmit="return false;">
+                                <div class="row">
+                                    <div class="form-group col-md-12 mb-4">
+                                        <input type="text" name="full_name" class="form-control" placeholder="Full Name"
+                                            required>
+                                        <div class="help-block with-errors">
+</div>
+                                    </div>
+                                    <div class="form-group col-md-12 mb-4">
+                                        <input type="text" name="phone" class="form-control" placeholder="Phone Number"
+                                            required>
+                                        <div class="help-block with-errors">
+</div>
+                                    </div>
+                                    <div class="form-group col-md-12 mb-5">
+                                        <input type="text" name="address" class="form-control" placeholder="Address"
+                                            required>
+                                        <div class="help-block with-errors">
+</div>
+                                    </div>
+                                    <div class="col-lg-12">
+                                        <div class="contact-form-btn">
+                                            <button type="button" class="btn-default"
+                                                onclick="return redirectTreatmentWhatsapp(this);">Request Consultation</button>
+                                            <div class="h3 hidden">
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- page Book Appointment End -->
+    </section>
+
+    <footer class="main-footer bg-section dark-section">
         <div class="container">
-
             <div class="row">
 
-                <div class="col-lg-4">
+                <div class="col-lg-4 col-md-12">
+                    <!-- About Footer start -->
+                    <div class="about-footer">
+                        <!-- Footer Logo Start -->
+                        <div class="footer-logo">
+                            <img src="images/logo/hairtreat-header-logo.svg" alt="HairTreat hair transplant and laser clinic logo">
+                        </div>
+                        <!-- Footer Logo End -->
 
-                    <!-- Page Single Sidebar Start -->
+                        <!-- About Footer Content Start -->
+                        <div class="about-footer-content">
+                            <p>HairTreat provides consultation-based hair restoration and hair-loss treatment using
+                                modern equipment, personalized treatment planning and professional aftercare support.
+                            </p>
+                        </div>
+                        <!-- About Footer Content End -->
 
-                    <div class="page-single-sidebar">
-
-                        <!-- Page Single Category List Start -->
-
-                        <div class="page-single-category-list wow fadeInUp">
-
-                            <h3>Professional Services</h3>
-
+                        <!-- Footer Social Link Start -->
+                        <div class="footer-social-links">
                             <ul>
-                                <li><a href="other-treatments/hair-prp">Hair PRP</a></li>
-                                <li><a href="hair-transplant">Hair Transplant</a></li>
-                                <li><a href="hair-transplant/eyebrow-transplant">Eyebrow Transplant</a></li>
-                                <li><a href="hair-transplant/female-hair-transplant">Female Hair Transplant</a></li>
-                                <li><a href="hair-transplant/hair-line-correction">Hair Line Correction</a></li>
-                                <li><a href="hair-transplant/beard-transplant">Beard Transplant</a></li>
-                                <li><a href="hair-transplant/method/fue">FUE</a></li>
-                                <li><a href="hair-transplant/method/fut-hair-transplant">FUT Hair Transplant</a></li>
-                                <li><a href="other-treatments/laser-hair-removal">Laser Hair Removal</a></li>
-                                <li><a href="hair-transplant/method/sapphire">Sapphire Hair Transplant</a></li>
-                                <li><a href="other-treatments/p-shot">P-Shot</a></li>
-                                <li><a href="other-treatments/gfc-prp">GFC PRP</a></li>
-                                <li><a href="laser-treatment">Laser Treatment</a></li>
-                                <li><a href="moustache-transplant">Moustache Transplant</a></li>
-                                <li><a href="hair-transplant-treatment">Hair Transplant Treatment</a></li>
+                                <li>
+<a href="https://www.facebook.com/hairtreat" target="_blank"
+                                        rel="noopener noreferrer" aria-label="Facebook">
+<i
+                                            class="fa-brands fa-facebook-f">
+</i>
+</a>
+</li>
+                                <li>
+<a href="https://www.instagram.com/hairtreatclinic" target="_blank"
+                                        rel="noopener noreferrer" aria-label="Instagram">
+<i
+                                            class="fa-brands fa-instagram">
+</i>
+</a>
+</li>
+                                <li>
+<a href="https://youtube.com/@hairtreat" target="_blank" rel="noopener noreferrer"
+                                        aria-label="YouTube">
+<i class="fa-brands fa-youtube">
+</i>
+</a>
+</li>
+                                <li>
+<a href="https://www.linkedin.com/company/hairtreat-hair-transplant-clinic/"
+                                        target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+<i
+                                            class="fa-brands fa-linkedin-in">
+</i>
+</a>
+</li>
                             </ul>
-
                         </div>
-
-                        <!-- Page Single Category List End -->
-
-
-
-                        <!-- Sidebar CTA Box Start -->
-
-                        <div class="sidebar-cta-box wow fadeInUp" data-wow-delay="0.25s">
-
-                            <!-- Sidebar CTA Image Start -->
-
-                            <div class="sidebar-cta-image">
-
-                                <figure>
-
-                                    <img src="images/available-treatments/laser-treatment.jpg" alt="">
-
-                                </figure>
-
-                            </div>
-
-                            <!-- Sidebar CTA Image End -->
-
-
-
-                            <!-- Sidebar CTA Item Start -->
-
-                            <div class="sidebar-cta-item">
-
-                                <!-- Icon Box Start -->
-
-                                <div class="icon-box">
-
-                                    <img src="images/icon-open-hour.svg" alt="">
-
-                                </div>
-
-                                <!-- Icon Box End -->
-
-
-
-                                <!-- Sidebar Cta Content Start -->
-
-                                <div class="sidebar-cta-content">
-
-                                    <h3>Opening Hours:</h3>
-
-                                    <p>11 AM - 8 PM</p>
-                                    <p>Always Open</p>
-                                </div>
-
-                                <!-- Sidebar Cta Content End -->
-
-                            </div>
-
-                            <!-- Sidebar CTA Item End -->
-
-                        </div>
-
-                        <!-- Sidebar CTA Box End -->
-
+                        <!-- Footer Social Link End -->
                     </div>
-
-                    <!-- Page Single Sidebar End -->
-
+                    <!-- About Footer End -->
                 </div>
-
-
 
                 <div class="col-lg-8">
-
-                    <!-- Service Single Content Start -->
-
-                    <div class="service-single-content">
-
-                        <!-- Page Single image Start -->
-
-                        <div class="page-single-image">
-
-                            <figure class="image-anime reveal">
-
-                                <img src="images/p-shot hero images.png" alt="P Shot treatment at HairTreat Clinic">
-
-                            </figure>
-
+                    <div class="footer-links-box footer-links-box-columns">
+                        <!-- Footer Links Start -->
+                        <div class="footer-links quick-links">
+                            <h3>Useful Pages</h3>
+                            <ul>
+                                <li>
+<a href="./">Home</a>
+</li>
+                                <li>
+<a href="hair-transplant">Hair Transplant</a>
+</li>
+                                <li>
+<a href="other-treatments">Transplant</a>
+</li>
+                                <li>
+<a href="about/hours-and-location">Hours &amp; Locations</a>
+</li>
+                                <li>
+<a href="about/hair-transplant-cost">Pricing</a>
+</li>
+                                <li>
+<a href="results">Results</a>
+</li>
+                                <li>
+<a href="about">About us</a>
+</li>
+                                <li>
+<a href="about/contact-us">Contact us</a>
+</li>
+                            </ul>
                         </div>
-
-                        <!-- Page Single image End -->
-
-
-
-                        <!-- Service Entry Start -->
-
-                        <div class="service-entry">
-
-                            <!-- <p class="wow fadeInUp">Enhance your natural beauty with our safe and effective Botox and dermal filler treatments. Botox helps reduce fine lines and wrinkles, giving you a youthful and refreshed look, while dermal fillers restore volume and contour to your face for a more lifted and rejuvenated appearance. Our expert specialists ensure precise and natural-looking results tailored to your unique features.</p>
-
-                            <p class="wow fadeInUp" data-wow-delay="0.2s">Our treatments are quick, minimally invasive, and require little to no downtime, making them perfect for those seeking immediate yet subtle enhancements. Whether you want to smooth out expression lines, add volume to your lips, or redefine your facial contours, our customized Botox and filler solutions help you achieve a naturally youthful glow with long-lasting results.</p> -->
-
-
-
-                            <!-- Service Expert Box Start -->
-
-                            <div class="service-enhance-box">
-
-                                <h2 class="text-anime-style-3">Why Choose Our P-Shot Treatment?</h2>
-
-                                <!-- <p class="wow fadeInUp" data-wow-delay="0.4s">Our advanced Botox and dermal filler treatments are designed to rejuvenate your appearance  precision and care. By targeting fine lines, wrinkles, and volume loss, we help you achieve a refreshed, youthful look without the need for surgery.</p> -->
-
-
-
-                                <!-- Service Expert Item List Start -->
-
-                                <div class="service-enhance-item-list">
-
-                                    <!-- Service Expert Item Start -->
-
-                                    <div class="service-enhance-item wow fadeInUp">
-
-                                        <div class="icon-box">
-
-                                            <img src="images/custom-icon-graft-implantation.svg"
-                                                alt="Treatment procedure icon">
-
-                                        </div>
-
-                                        <div class="service-enhance-item-content">
-
-                                            <h3>P-Shot Therapy</h3>
-
-                                            <p>The Priapus Shot (P-Shot) uses growth factors derived from your own blood
-                                                to naturally enhance male performance and wellness.</p>
-
-                                        </div>
-
-                                    </div>
-
-                                    <!-- Service Expert Item End -->
-
-
-
-                                    <!-- Service Expert Item Start -->
-
-                                    <div class="service-enhance-item wow fadeInUp" data-wow-delay="0.2s">
-
-                                        <div class="icon-box">
-
-                                            <img src="images/custom-icon-treatment-preparation.svg"
-                                                alt="Treatment preparation icon">
-
-                                        </div>
-
-                                        <div class="service-enhance-item-content">
-
-                                            <h3>Regenerative Performance Boost</h3>
-
-                                            <p>Targeted injections stimulate tissue repair, improve circulation, and
-                                                support stronger, healthier function.</p>
-
-                                        </div>
-
-                                    </div>
-
-                                    <!-- Service Expert Item End -->
-
-
-
-                                    <!-- Service Expert Item Start -->
-
-                                    <div class="service-enhance-item wow fadeInUp" data-wow-delay="0.4s">
-
-                                        <div class="icon-box">
-
-                                            <img src="images/custom-icon-natural-results.svg"
-                                                alt="Natural results icon">
-
-                                        </div>
-
-                                        <div class="service-enhance-item-content">
-
-                                            <h3>Natural & Medication-Free</h3>
-
-                                            <p>A safe regenerative treatment that works with your body's natural healing
-                                                process - no drugs, no surgery.</p>
-
-                                        </div>
-
-                                    </div>
-
-                                    <!-- Service Expert Item End -->
-
-                                </div>
-
-                                <!-- Service Expert Item List End -->
-
-
-
-                                <!-- Service Entry Image Video Start -->
-
-                                <!-- <div class="servie-entry-video-image intro-video-box">
-
-                                    <div class="servie-entry-image">
-
-                                        <figure class="image-anime reveal">
-
-                                            <img src="images/servie-entry-video-image.jpg" alt="">
-
-                                        </figure>
-
-                                    </div>
-
-                                    <div class="video-play-button">
-
-                                        <a href="https://www.youtube.com/watch?v=Y-x0efG1seA" class="popup-video" data-cursor-text="Play">Play</a>
-
-                                    </div>
-
-                                </div> -->
-
-                                <!-- Service Entry Image Video End -->
-
-
-
-                                <!-- <p class="wow fadeInUp">Enhance your natural beauty with our safe and effective Botox and dermal filler treatments. Botox helps reduce fine lines and wrinkles, giving you a youthful and refreshed look, while dermal fillers restore volume and contour to your face for a more lifted and rejuvenated appearance. Our expert specialists ensure precise and natural-looking results tailored to your unique features.</p>
-
-                            </div> -->
-
-                                <!-- Service Expert Box End -->
-
-
-
-                                <!-- Service Archive Box Start -->
-
-                                <div class="service-achieve-box">
-
-                                    <h2 class="text-anime-style-3">How P-Shot Works</h2>
-
-                                    <p class="wow fadeInUp" data-wow-delay="0.2s">Simple, effective, and professional
-                                        steps to your wellness journey.</p>
-
-
-
-                                    <!-- Service Archive List Start -->
-
-                                    <div class="service-achieve-list">
-
-                                        <!-- Service Achieve Item Start -->
-
-                                        <div class="how-work-step-item wow fadeInUp" data-wow-delay="0.4s">
-
-                                            <div class="icon-box">
-
-                                                <img src="images/icon-appointment-item-1.svg"
-                                                    alt="Doctor consultation icon">
-
-                                            </div>
-
-                                            <div class="how-work-step-content">
-
-                                                <h3> Consultation</h3>
-
-                                                <p>Private evaluation of your health goals and suitability for the
-                                                    treatment.</p>
-
-                                            </div>
-
-                                        </div>
-
-                                        <!-- Service Achieve Step Item End -->
-
-
-
-                                        <!-- Service Achieve Item Start -->
-
-                                        <div class="how-work-step-item wow fadeInUp" data-wow-delay="0.6s">
-
-                                            <div class="icon-box">
-
-                                                <img src="images/custom-icon-hair-extraction.svg"
-                                                    alt="Extraction and collection icon">
-
-                                            </div>
-
-                                            <div class="how-work-step-content">
-
-                                                <h3> Blood Collection</h3>
-
-                                                <p>A small amount of blood is drawn, similar to a routine blood test.
-                                                </p>
-
-                                            </div>
-
-                                        </div>
-
-                                        <!-- Service Achieve Step Item End -->
-
-
-
-                                        <!-- Service Achieve Item Start -->
-
-                                        <div class="how-work-step-item wow fadeInUp" data-wow-delay="0.8s">
-
-                                            <div class="icon-box">
-
-                                                <img src="images/custom-icon-treatment-preparation.svg"
-                                                    alt="Treatment preparation icon">
-
-                                            </div>
-
-                                            <div class="how-work-step-content">
-
-                                                <h3> Centrifugation</h3>
-
-                                                <p>Blood is processed in a centrifuge to isolate highly concentrated
-                                                    PRP.</p>
-
-                                            </div>
-
-                                        </div>
-
-                                        <!-- Service Achieve Step Item End -->
-
-
-
-                                        <!-- Service Achieve Item Start -->
-
-                                        <div class="how-work-step-item wow fadeInUp" data-wow-delay="1s">
-
-                                            <div class="icon-box">
-
-                                                <img src="images/custom-icon-graft-implantation.svg"
-                                                    alt="Treatment procedure icon">
-
-                                            </div>
-
-                                            <div class="how-work-step-content">
-
-                                                <h3> Application</h3>
-
-                                                <p>The PRP is precisely applied to the target area with local numbing.
-                                                </p>
-
-                                            </div>
-
-                                        </div>
-
-                                        <!-- Service Achieve Step Item End -->
-
-                                    </div>
-
-                                    <!-- Service Archive List End -->
-
-                                </div>
-
-                                <!-- Service Archive Box End -->
-
-                            </div>
-
-                            <!-- Service Entry End -->
-
-
-
-                            <section class="pt-5 pb-3 pricing-card-section">
-
-                                <div class="container">
-
-
-
-                                    <div class="section-title text-center mb-5">
-
-                                        <h2>Investment in Your <span>Confidence</span></h2>
-
-                                        <p>Flexible treatment packages designed to give you the best value and results.
-                                        </p>
-
-                                    </div>
-
-
-
-                                    <div class="row justify-content-center g-4">
-
-
-
-                                        <div class="col-lg-5 col-md-6">
-
-                                            <div class="card pricing-card h-100">
-
-                                                <div class="card-body">
-
-
-
-                                                    <span class="pricing-label">Starter</span>
-
-
-
-                                                    <h5 class="card-title">Single Session</h5>
-
-
-
-                                                    <div class="pricing-amount">&#2547;12,500</div>
-
-
-
-                                                    <ul class="pricing-feature-list">
-
-                                                        <li>Complete PRP Procedure</li>
-
-                                                        <li>Scalp Micro-needling</li>
-
-                                                        <li>Post-Care Consultation</li>
-
-                                                    </ul>
-
-
-
-                                                    <a href="about/contact-us" class="btn pricing-card-btn">
-
-                                                        Book Single Session
-
-                                                    </a>
-
-
-
-                                                </div>
-
-                                            </div>
-
-                                        </div>
-
-
-
-                                        <div class="col-lg-5 col-md-6">
-
-                                            <div class="card pricing-card pricing-card-featured h-100">
-
-
-
-                                                <span class="recommended-badge">Recommended</span>
-
-
-
-                                                <div class="card-body">
-
-
-
-                                                    <span class="pricing-label">Results Package</span>
-
-
-
-                                                    <h5 class="card-title">4 Session Bundle</h5>
-
-
-
-                                                    <div class="pricing-amount">
-
-                                                        &#2547;40,000
-
-                                                        <del>&#2547;50,000</del>
-
-                                                    </div>
-
-
-
-                                                    <ul class="pricing-feature-list">
-
-                                                        <li>Complimentary Scalp Scan</li>
-
-                                                        <li>Complete PRP Procedure</li>
-
-                                                        <li>Scalp Micro-needling</li>
-
-                                                        <li>Hair Nutrition Guide</li>
-
-                                                    </ul>
-
-
-
-                                                    <a href="about/contact-us"
-                                                        class="btn pricing-card-btn pricing-card-btn-featured">
-
-                                                        Book 4 Session Bundle
-
-                                                    </a>
-
-
-
-                                                </div>
-
-                                            </div>
-
-                                        </div>
-
-
-
-                                    </div>
-
-                                </div>
-
-                            </section>
-
-
-
-                            <!-- Page Single FAQs start -->
-
-                            <div class="page-single-faqs">
-
-                                <!-- Section Title Start -->
-
-                                <div class="section-title">
-
-                                    <h2 class="text-anime-style-3" data-cursor="-opaque">Got questions? we've got
-                                        answers!</h2>
-
-                                </div>
-
-                                <!-- Section Title End -->
-
-
-
-                                <!-- FAQ Accordion Start -->
-
-                                <div class="faq-accordion" id="accordion">
-
-                                    <!-- FAQ Item Start -->
-
-                                    <div class="accordion-item wow fadeInUp">
-
-                                        <h2 class="accordion-header" id="heading1">
-
-                                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                                                data-bs-target="#collapse1" aria-expanded="true"
-                                                aria-controls="collapse1">
-
-                                                1. Is the P-Shot procedure painful?
-
-                                            </button>
-
-                                        </h2>
-
-                                        <div id="collapse1" class="accordion-collapse collapse show"
-                                            aria-labelledby="heading1" data-bs-parent="#accordion">
-
-                                            <div class="accordion-body">
-
-                                                <p>We use a powerful local numbing agent to ensure the procedure is as
-                                                    comfortable as possible. Most patients report only minimal
-                                                    discomfort or a slight pressure sensation.</p>
-
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-
-                                    <!-- FAQ Item End -->
-
-
-
-                                    <!-- FAQ Item Start -->
-
-                                    <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s">
-
-                                        <h2 class="accordion-header" id="heading2">
-
-                                            <button class="accordion-button collapsed" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapse2"
-                                                aria-expanded="false" aria-controls="collapse2">
-
-                                                2. How long does it take to see results?
-
-                                            </button>
-
-                                        </h2>
-
-                                        <div id="collapse2" class="accordion-collapse collapse"
-                                            aria-labelledby="heading2" data-bs-parent="#accordion">
-
-                                            <div class="accordion-body">
-
-                                                <p>While some men notice immediate improvements, the full regenerative
-                                                    effects typically peak between 3 to 6 months after the procedure as
-                                                    new tissue grows.</p>
-
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-
-                                    <!-- FAQ Item End -->
-
-
-
-                                    <!-- FAQ Item Start -->
-
-                                    <div class="accordion-item wow fadeInUp" data-wow-delay="0.4s">
-
-                                        <h2 class="accordion-header" id="heading3">
-
-                                            <button class="accordion-button collapsed" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapse3"
-                                                aria-expanded="false" aria-controls="collapse3">
-
-                                                3. Is there any downtime?
-
-                                            </button>
-
-                                        </h2>
-
-                                        <div id="collapse3" class="accordion-collapse collapse"
-                                            aria-labelledby="heading3" data-bs-parent="#accordion">
-
-                                            <div class="accordion-body">
-
-                                                <p>There is virtually no downtime. Most patients can return to work and
-                                                    normal activities immediately, though we recommend waiting 24-48
-                                                    hours before sexual activity.</p>
-
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-
-                                    <!-- FAQ Item End -->
-
-
-
-                                    <!-- FAQ Item Start -->
-
-                                    <div class="accordion-item wow fadeInUp" data-wow-delay="0.6s">
-
-                                        <h2 class="accordion-header" id="heading4">
-
-                                            <button class="accordion-button collapsed" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapse4"
-                                                aria-expanded="false" aria-controls="collapse4">
-
-                                                4. Are there side effects?
-
-                                            </button>
-
-                                        </h2>
-
-                                        <div id="collapse4" class="accordion-collapse collapse"
-                                            aria-labelledby="heading4" data-bs-parent="#accordion">
-
-                                            <div class="accordion-body">
-
-                                                <p>Because the P-Shot uses your own blood, the risk of an allergic
-                                                    reaction or rejection is non-existent. Temporary swelling or minor
-                                                    bruising at the injection site is possible.</p>
-
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-
-                                    <!-- FAQ Item End -->
-
-                                </div>
-
-                                <!-- FAQ Accordion End -->
-
-                            </div>
-
-                            <!-- Page Single FAQs End -->
-                            <!-- page Book Appointment Start -->
-                            <div class="page-book-appointment treatment-skin-analysis-section">
-                                <div class="container">
-                                    <div class="row align-items-center">
-                                        <div class="col-lg-6">
-                                            <div class="our-appointment-content">
-                                                <div class="section-title">
-                                                    <h3 class="wow fadeInUp">appointment</h3>
-                                                    <h2 class="text-anime-style-3" data-cursor="-opaque">Book Your Free
-                                                        Skin Analysis</h2>
-                                                    <p class="wow fadeInUp" data-wow-delay="0.2s">Ready to start your
-                                                        journey to smooth, hair-free skin? Fill out the form and our
-                                                        specialist will contact you within 24 hours to schedule your
-                                                        consultation.</p>
-                                                </div>
-                                                <div class="appointment-content-body">
-                                                    <div class="appointment-item wow fadeInUp" data-wow-delay="0.2s">
-                                                        <div class="icon-box">
-                                                            <img src="images/icon-appointment-item-1.svg" alt="">
-                                                        </div>
-                                                        <div class="appointment-item-content">
-                                                            <h3>Customer Services</h3>
-                                                            <p><a href="tel:+8801805002681">+8801805002681</a></p>
-                                                        </div>
-                                                    </div>
-                                                    <div class="appointment-item wow fadeInUp" data-wow-delay="0.4s">
-                                                        <div class="icon-box">
-                                                            <img src="images/icon-appointment-item-2.svg" alt="">
-                                                        </div>
-                                                        <div class="appointment-item-content">
-                                                            <p>11 AM to 8 PM</p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-lg-6">
-                                            <div class="appointment-form">
-                                                <form id="pShotWhatsappForm" action="https://api.whatsapp.com/send"
-                                                    method="GET" class="wow fadeInUp"
-                                                    onsubmit="return redirectPShotWhatsapp(this);">
-                                                    <input type="hidden" name="phone" value="8801805002681">
-                                                    <div class="row">
-                                                        <div class="form-group col-md-12 mb-4">
-                                                            <input type="text" name="full_name" class="form-control"
-                                                                placeholder="Full Name" required>
-                                                            <div class="help-block with-errors"></div>
-                                                        </div>
-                                                        <div class="form-group col-md-12 mb-4">
-                                                            <input type="text" name="customer_phone"
-                                                                class="form-control" placeholder="Phone Number"
-                                                                required>
-                                                            <div class="help-block with-errors"></div>
-                                                        </div>
-                                                        <div class="form-group col-md-12 mb-5">
-                                                            <input type="text" name="address" class="form-control"
-                                                                placeholder="Address" required>
-                                                            <div class="help-block with-errors"></div>
-                                                        </div>
-                                                        <div class="col-lg-12">
-                                                            <div class="contact-form-btn">
-                                                                <button type="submit"
-                                                                    class="btn-default">submit</button>
-                                                                <div class="h3 hidden"></div>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </form>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- page Book Appointment End -->
-
+                        <!-- Footer Links End -->
+
+                        <!-- Footer Links Start -->
+                        <div class="footer-links footer-treatment-links">
+                            <h3>Treatments</h3>
+                            <ul>
+                                <li>
+<a href="other-treatments/hair-prp">Hair PRP</a>
+</li>
+                                <li>
+<a href="hair-transplant/hair-line-correction">Hair Line Correction</a>
+</li>
+                                <li>
+<a href="hair-transplant/method/fue">FUE</a>
+</li>
+                                <li>
+<a href="other-treatments/laser-hair-removal">Laser Hair Removal</a>
+</li>
+                                <li>
+<a href="other-treatments/p-shot">P-Shot</a>
+</li>
+                                <li>
+<a href="other-treatments/gfc-prp">GFC PRP</a>
+</li>
+                                <li>
+<a href="hair-transplant">Hair Transplant</a>
+</li>
+                                <li>
+<a href="hair-transplant/eyebrow-transplant">Eyebrow Transplant</a>
+</li>
+                                <li>
+<a href="hair-transplant/female-hair-transplant">Female Hair Transplant</a>
+</li>
+                                <li>
+<a href="hair-transplant/beard-transplant">Beard Transplant</a>
+</li>
+                                <li>
+<a href="hair-transplant/method/fut-hair-transplant">FUT Hair Transplant</a>
+</li>
+                                <li>
+<a href="hair-transplant/method/sapphire">Sapphire Hair Transplant</a>
+</li>
+                            </ul>
                         </div>
+                        <!-- Footer Links End -->
 
-                        <!-- Service Single Content End -->
-
+                        <!-- Footer Links Start -->
+                        <div class="footer-links footer-chamber-links">
+                            <h3>Chamber Address</h3>
+                            <ul>
+                                <li>
+                                    <strong>
+<a href="https://hairtreat.com.bd/" target="_blank"
+                                            rel="noopener">HairTreat</a>
+</strong>
+                                    <a href="https://www.google.com/maps/place/Hair+Treat/@23.8755355,90.3879628,17z/data=!3m1!4b1!4m6!3m5!1s0xaeab4d22846befc1:0x5bce4e019fd18f28!8m2!3d23.8755355!4d90.3905377!16s%2Fg%2F11xlztc2gv?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D"
+                                        target="_blank" rel="noopener noreferrer">Lift:4, House:1/B, Garib E Newaz
+                                        Avenue, Sector 11, Uttara, Dhaka, Bangladesh, 1230</a>
+                                    <a href="tel:+8801805002681">(+88) 01805 002681</a>
+                                </li>
+                                <li>
+                                    <strong>
+<a href="https://www.google.com/maps/place/Dr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail/@24.2517124,89.9200072,645m/data=!3m1!1e3!4m14!1m7!3m6!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!2sDr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922!3m5!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922?hl=en-BD&amp;entry=ttu&amp;g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank"
+                                            rel="noopener">Tangail Chamber:</a>
+</strong>
+                                    <a href="https://www.google.com/maps/place/Dr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail/@24.2517124,89.9200072,645m/data=!3m1!1e3!4m14!1m7!3m6!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!2sDr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922!3m5!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922?hl=en-BD&amp;entry=ttu&amp;g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D"
+                                        target="_blank" rel="noopener noreferrer">Dr. Jakaria Skin, Sex Physician and Hair Transplant Surgeon, Tangail</a>
+                                    <a href="tel:+8801805002688">(+88) 01805 002688</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- Footer Links End -->
                     </div>
-
                 </div>
 
+                <div class="col-lg-12">
+                    <!-- Footer Copyright Section Start -->
+                    <div class="footer-copyright footer-copyright-split">
+                        <!-- Footer Copyright Text Start -->
+                        <div class="footer-copyright-text">
+                            <p>Copyright &copy; 2026 All Rights Reserved.</p>
+                        </div>
+                        <div class="footer-credit-text">
+                            <p>Designed &amp; Developed by <a href="https://tailoreditbd.com/" target="_blank"
+                                    rel="noopener">TailoredITBD</a>
+</p>
+                        </div>
+                        <!-- Footer Copyright Text End -->
+                    </div>
+                    <!-- Footer Copyright Section End -->
+                </div>
             </div>
-
         </div>
-
-        <!-- Page Service Single End -->
-
-        <footer class="main-footer bg-section dark-section">
-            <div class="container">
-                <div class="row">
-
-                    <div class="col-lg-4 col-md-12">
-                        <!-- About Footer start -->
-                        <div class="about-footer">
-                            <!-- Footer Logo Start -->
-                            <div class="footer-logo">
-                                <img src="images/logo/hairtreat-header-logo.svg"
-                                    alt="HairTreat hair transplant and laser clinic logo">
-                            </div>
-                            <!-- Footer Logo End -->
-
-                            <!-- About Footer Content Start -->
-                            <div class="about-footer-content">
-                                <p>HairTreat provides consultation-based hair restoration and hair-loss treatment using
-                                    modern equipment, personalized treatment planning and professional aftercare
-                                    support.</p>
-                            </div>
-                            <!-- About Footer Content End -->
-
-                            <!-- Footer Social Link Start -->
-                            <div class="footer-social-links">
-                                <ul>
-                                    <li><a href="https://www.facebook.com/hairtreat" target="_blank"
-                                            rel="noopener noreferrer" aria-label="Facebook"><i
-                                                class="fa-brands fa-facebook-f"></i></a></li>
-                                    <li><a href="https://www.instagram.com/hairtreatclinic" target="_blank"
-                                            rel="noopener noreferrer" aria-label="Instagram"><i
-                                                class="fa-brands fa-instagram"></i></a></li>
-                                    <li><a href="https://youtube.com/@hairtreat" target="_blank"
-                                            rel="noopener noreferrer" aria-label="YouTube"><i
-                                                class="fa-brands fa-youtube"></i></a></li>
-                                    <li><a href="https://www.linkedin.com/company/hairtreat-hair-transplant-clinic/"
-                                            target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
-                                                class="fa-brands fa-linkedin-in"></i></a></li>
-                                </ul>
-                            </div>
-                            <!-- Footer Social Link End -->
-                        </div>
-                        <!-- About Footer End -->
-                    </div>
-
-                    <div class="col-lg-8">
-                        <div class="footer-links-box footer-links-box-columns">
-                            <!-- Footer Links Start -->
-                            <div class="footer-links quick-links">
-                                <h3>Useful Pages</h3>
-                                <ul>
-                                    <li><a href="./">Home</a></li>
-                                    <li><a href="hair-transplant">Hair Transplant</a></li>
-                                    <li><a href="other-treatments">Transplant</a></li>
-                                    <li><a href="about/hours-and-location">Hours &amp; Locations</a></li>
-                                    <li><a href="about/hair-transplant-cost">Pricing</a></li>
-                                    <li><a href="results">Results</a></li>
-                                    <li><a href="about">About us</a></li>
-                                    <li><a href="about/contact-us">Contact us</a></li>
-                                </ul>
-                            </div>
-                            <!-- Footer Links End -->
-
-                            <!-- Footer Links Start -->
-                            <div class="footer-links footer-treatment-links">
-                                <h3>Treatments</h3>
-                                <ul>
-                                    <li><a href="other-treatments/hair-prp">Hair PRP</a></li>
-                                    <li><a href="hair-transplant/hair-line-correction">Hair Line Correction</a></li>
-                                    <li><a href="hair-transplant/method/fue">FUE</a></li>
-                                    <li><a href="other-treatments/laser-hair-removal">Laser Hair Removal</a></li>
-                                    <li><a href="other-treatments/p-shot">P-Shot</a></li>
-                                    <li><a href="other-treatments/gfc-prp">GFC PRP</a></li>
-                                    <li><a href="hair-transplant">Hair Transplant</a></li>
-                                    <li><a href="hair-transplant/eyebrow-transplant">Eyebrow Transplant</a></li>
-                                    <li><a href="hair-transplant/female-hair-transplant">Female Hair Transplant</a></li>
-                                    <li><a href="hair-transplant/beard-transplant">Beard Transplant</a></li>
-                                    <li><a href="hair-transplant/method/fut-hair-transplant">FUT Hair Transplant</a>
-                                    </li>
-                                    <li><a href="hair-transplant/method/sapphire">Sapphire Hair Transplant</a></li>
-                                </ul>
-                            </div>
-                            <!-- Footer Links End -->
-
-                            <!-- Footer Links Start -->
-                            <div class="footer-links footer-chamber-links">
-                                <h3>Chamber Address</h3>
-                                <ul>
-                                    <li>
-                                        <strong><a href="https://hairtreat.com.bd/" target="_blank"
-                                                rel="noopener">HairTreat</a></strong>
-                                        <a href="https://www.google.com/maps/place/Hair+Treat/@23.8755355,90.3879628,17z/data=!3m1!4b1!4m6!3m5!1s0xaeab4d22846befc1:0x5bce4e019fd18f28!8m2!3d23.8755355!4d90.3905377!16s%2Fg%2F11xlztc2gv?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D"
-                                            target="_blank" rel="noopener noreferrer">Lift:4, House:1/B, Garib E Newaz
-                                            Avenue, Sector 11, Uttara, Dhaka, Bangladesh, 1230</a>
-                                        <a href="tel:+8801805002681">(+88) 01805 002681</a>
-                                    </li>
-                                    <li>
-                                        <strong><a href="https://www.google.com/maps/place/Dr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail/@24.2517124,89.9200072,645m/data=!3m1!1e3!4m14!1m7!3m6!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!2sDr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922!3m5!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922?hl=en-BD&amp;entry=ttu&amp;g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank"
-                                                rel="noopener">Tangail Chamber:</a></strong>
-                                        <a href="https://www.google.com/maps/place/Dr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail/@24.2517124,89.9200072,645m/data=!3m1!1e3!4m14!1m7!3m6!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!2sDr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922!3m5!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922?hl=en-BD&amp;entry=ttu&amp;g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D"
-                                            target="_blank" rel="noopener noreferrer">Dr. Jakaria Skin, Sex Physician and Hair Transplant Surgeon, Tangail</a>
-                                        <a href="tel:+8801805002688">(+88) 01805 002688</a>
-                                    </li>
-                                </ul>
-                            </div>
-                            <!-- Footer Links End -->
-                        </div>
-                    </div>
-
-                    <div class="col-lg-12">
-                        <!-- Footer Copyright Section Start -->
-                        <div class="footer-copyright footer-copyright-split">
-                            <!-- Footer Copyright Text Start -->
-                            <div class="footer-copyright-text">
-                                <p>Copyright &copy; 2026 All Rights Reserved.</p>
-                            </div>
-                            <div class="footer-credit-text">
-                                <p>Designed &amp; Developed by <a href="https://tailoreditbd.com/" target="_blank"
-                                        rel="noopener">TailoredITBD</a></p>
-                            </div>
-                            <!-- Footer Copyright Text End -->
-                        </div>
-                        <!-- Footer Copyright Section End -->
-                    </div>
-                </div>
-            </div>
-        </footer>
-
-        <script>
-            function redirectPShotWhatsapp(form) {
-                if (!form.checkValidity()) {
-                    form.reportValidity();
-                    return false;
-                }
-
-                var whatsappNumber = form.querySelector('[name="phone"]').value.replace(/[^0-9]/g, "");
-                var fullName = form.querySelector('[name="full_name"]').value.trim();
-                var customerPhone = form.querySelector('[name="customer_phone"]').value.trim();
-                var address = form.querySelector('[name="address"]').value.trim();
-                var message = "Hello, I want to book a P-Shot.\n"
-                    + "Full Name: " + fullName + "\n"
-                    + "Phone Number: " + customerPhone + "\n"
-                    + "Address: " + address;
-
-                window.dataLayer = window.dataLayer || [];
-                window.dataLayer.push({
-                    event: 'lead_form_success',
-                    lead_type: 'appointment'
-                });
-                window.location.href = "https://api.whatsapp.com/send?phone=" + whatsappNumber
-                    + "&text=" + encodeURIComponent(message);
-                return false;
-            }
-        </script>
+    </footer>
 
 
+    <script src="js/jquery-3.7.1.min.js">
+</script>
+    <script src="js/validator.min.js">
+</script>
 
-        <script src="js/jquery-3.7.1.min.js"></script>
-        <script src="js/validator.min.js"></script>
+    <script src="js/bootstrap.min.js">
+</script>
 
-        <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.slicknav.js">
+</script>
 
-        <script src="js/jquery.slicknav.js"></script>
+    <script src="js/jquery.magnific-popup.min.js">
+</script>
 
-        <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/wow.min.js">
+</script>
 
-        <script src="js/wow.min.js"></script>
+    <script src="js/gsap.min.js">
+</script>
+    <script src="js/magiccursor.js">
+</script>
 
-        <script src="js/gsap.min.js"></script>
-        <script src="js/magiccursor.js"></script>
 
+    <script src="js/swiper-bundle.min.js">
+</script>
 
-        <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/ScrollTrigger.min.js">
+</script>
 
-        <script src="js/ScrollTrigger.min.js"></script>
+    <script src="js/SplitText.js">
+</script>
 
-        <script src="js/SplitText.js"></script>
+    <script src="js/SmoothScroll.js">
+</script>
 
-        <script src="js/SmoothScroll.js"></script>
+    <script src="js/jquery.counterup.min.js">
+</script>
 
-        <script src="js/jquery.counterup.min.js"></script>
+    <script src="js/jquery.waypoints.min.js">
+</script>
 
-        <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/parallaxie.js">
+</script>
 
-        <script src="js/parallaxie.js"></script>
+    <script src="js/jquery.mb.YTPlayer.min.js">
+</script>
 
-        <script src="js/jquery.mb.YTPlayer.min.js"></script>
-
-        <script src="js/function.js?v=about-doctors-profile-20261125"></script>
+    <script src="js/function.js?v=about-doctors-profile-20261125">
+</script>
 
 </body>
 

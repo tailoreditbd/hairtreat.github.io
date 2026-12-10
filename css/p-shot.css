@@ -1,0 +1,143 @@
+﻿/* P-Shot overview and benefits, scoped to these two sections. */
+.pshot-overview {
+    margin-top: 40px;
+    padding: 32px !important;
+    border: 1px solid #efdfd6;
+    border-radius: 24px;
+    background: #fffaf7;
+}
+.pshot-overview .female-pricing-heading,
+.pshot-benefits > h3 {
+    margin-bottom: 18px;
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.25;
+}
+.pshot-overview .female-pricing-intro > .row > .col-lg-12 > p,
+.pshot-benefits > p {
+    max-width: 960px;
+    margin-bottom: 24px;
+    line-height: 1.8;
+}
+.pshot-overview ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 32px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.pshot-overview ul li {
+    position: relative;
+    padding: 20px 0 20px 22px;
+    margin: 0;
+    border-top: 1px solid #efdfd6;
+    line-height: 1.75;
+    min-width: 0;
+}
+.pshot-overview ul li::before {
+    content: '';
+    position: absolute;
+    top: 30px;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #ca5d37;
+}
+.pshot-overview ul li strong,
+.pshot-benefits .service-enhance-item-content strong {
+    display: block;
+    color: #48200d;
+    margin-bottom: 6px;
+    font-size: 17px;
+    line-height: 1.5;
+}
+.pshot-overview ul li:last-child {
+    grid-column: 1 / -1;
+    padding-bottom: 0;
+}
+.pshot-benefits {
+    margin-top: 48px;
+    margin-bottom: 32px;
+}
+.pshot-benefits .service-enhance-item-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 24px;
+}
+.pshot-benefits .service-enhance-item {
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 24px 26px;
+    border: 1px solid #efdfd6;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(72, 32, 13, 0.035);
+}
+.pshot-benefits .service-enhance-item:first-child {
+    grid-column: 1 / -1;
+    background: #fff7f1;
+    border-left: 3px solid #ca5d37;
+}
+.pshot-benefits .service-enhance-item-content {
+    width: 100%;
+}
+.pshot-benefits .service-enhance-item-content p {
+    margin: 0;
+    line-height: 1.8;
+}
+@media (max-width: 767px) {
+    .pshot-overview {
+        margin-top: 28px;
+        padding: 24px 20px !important;
+        border-radius: 18px;
+    }
+    .pshot-overview ul,
+    .pshot-benefits .service-enhance-item-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .pshot-overview ul li {
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+    .pshot-overview ul li::before {
+        top: 26px;
+    }
+    .pshot-benefits {
+        margin-top: 32px;
+    }
+    .pshot-benefits .service-enhance-item {
+        padding: 20px;
+    }
+}
+
+/* Keep heading size distinct from heading level inherited from the template. */
+.pshot-page.laser-hair-removal-page-service .laser-hair-removal-content h2,
+.pshot-page .laser-hair-removal-content .laser-pricing-section h2.female-pricing-heading {
+    font-size: 32px !important;
+    line-height: 1.3;
+}
+.pshot-page.laser-hair-removal-page-service .laser-hair-removal-content h3 {
+    font-size: 24px !important;
+    line-height: 1.4;
+}
+.pshot-page .laser-hair-removal-content .faq-accordion h3.accordion-header,
+.pshot-page .laser-hair-removal-content .faq-accordion h3.accordion-header .accordion-button {
+    font-size: 20px !important;
+    line-height: 1.5;
+}
+@media (max-width: 767px) {
+    .pshot-page.laser-hair-removal-page-service .laser-hair-removal-content h2,
+    .pshot-page .laser-hair-removal-content .laser-pricing-section h2.female-pricing-heading {
+        font-size: 26px !important;
+    }
+    .pshot-page.laser-hair-removal-page-service .laser-hair-removal-content h3 {
+        font-size: 20px !important;
+    }
+    .pshot-page .laser-hair-removal-content .faq-accordion h3.accordion-header,
+    .pshot-page .laser-hair-removal-content .faq-accordion h3.accordion-header .accordion-button {
+        font-size: 18px !important;
+    }
+}
