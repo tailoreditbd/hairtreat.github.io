@@ -29,28 +29,28 @@
     <meta name="robots" content="index, follow">
     <script data-clean-url-script>
         (function () {
-            var cleanPath = 'about';
-            if (window.location.pathname.endsWith('/about.html')) {
-                var target = window.location.pathname.replace(/about\.html$/, cleanPath);
+            var cleanPath = 'about/doctors-profile';
+            if (window.location.pathname.endsWith('/about/doctors-profile.html')) {
+                var target = window.location.pathname.replace(/about\/doctors-profile\.html$/, cleanPath);
                 window.history.replaceState(null, '', target + window.location.search + window.location.hash);
             }
         })();
     </script>
     <!-- Page Title -->
-    <title>Doctor's Profile | HairTreat</title>
+    <title>Hair Transplant Doctors in Dhaka | HairTreat Doctor Profiles</title>
     <link rel="canonical" href="https://hairtreat.com.bd/about/doctors-profile">
     <meta name="description"
-        content="Doctor's Profile at HairTreat.">
-    <meta property="og:title" content="Doctor's Profile | HairTreat">
+        content="Meet the doctors at HairTreat, Uttara. See their qualifications, training, and experience in hair transplant, PRP, and laser care, then book a free consultation.">
+    <meta property="og:title" content="Hair Transplant Doctors in Dhaka | HairTreat Doctor Profiles">
     <meta property="og:description"
-        content="Doctor's Profile at HairTreat.">
-    <meta property="og:image" content="">
+        content="Meet the doctors at HairTreat, Uttara. See their qualifications, training, and experience in hair transplant, PRP, and laser care, then book a free consultation.">
+    <meta property="og:image" content="https://hairtreat.com.bd/images/expert-doctors/dr-sm-jakaria-hairtreat.jpg">
     <meta property="og:url" content="https://hairtreat.com.bd/about/doctors-profile">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Doctor's Profile | HairTreat">
+    <meta name="twitter:title" content="Hair Transplant Doctors in Dhaka | HairTreat Doctor Profiles">
     <meta name="twitter:description"
-        content="Doctor's Profile at HairTreat.">
-    <meta name="twitter:image" content="">
+        content="Meet the doctors at HairTreat, Uttara. See their qualifications, training, and experience in hair transplant, PRP, and laser care, then book a free consultation.">
+    <meta name="twitter:image" content="https://hairtreat.com.bd/images/expert-doctors/dr-sm-jakaria-hairtreat.jpg">
     <meta name="author" content="hairtreat.com.bd/">
     <!-- Favicon Icon -->
     <link rel="icon" type="image/svg+xml" href="images/favicon/hairtreat-favicon.svg">
@@ -75,6 +75,95 @@
     <link rel="stylesheet" href="css/mousecursor.css">
     <!-- Main Custom Css -->
     <link href="css/custom.css?v=breadcrumb-style-20261020-2" rel="stylesheet" media="screen">
+    <style>
+        .doctors-profile-page {
+            padding: 80px 0;
+        }
+
+        .doctors-profile-content {
+            margin-bottom: 50px;
+        }
+
+        .doctors-profile-content a:not(.btn-default),
+        .doctors-profile-faq a {
+            color: #065dcc;
+        }
+
+        .doctors-profile-content a:not(.btn-default):hover,
+        .doctors-profile-faq a:hover {
+            color: #004499;
+            text-decoration: underline;
+        }
+
+        .doctors-profile-content a.btn-default,
+        .doctors-profile-content a.btn-default:hover,
+        .doctors-profile-content a.btn-default:focus {
+            color: var(--white-color);
+        }
+
+        .doctors-profile-card {
+            margin: 45px 0;
+            padding: 32px;
+            border: 1px solid var(--divider-color);
+            border-radius: 24px;
+            background: var(--secondary-color);
+        }
+
+        .doctors-profile-portrait {
+            margin: 0;
+            overflow: hidden;
+            border-radius: 18px;
+            background: var(--white-color);
+        }
+
+        .doctors-profile-portrait img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .doctors-profile-content .doctors-profile-card h2 {
+            margin-top: 0;
+        }
+
+        .doctors-consultation-card {
+            margin: 40px 0;
+            padding: 32px;
+            border: 1px solid var(--divider-color);
+            border-radius: 24px;
+            background: var(--secondary-color);
+        }
+
+        .doctors-profile-faq {
+            padding: 0;
+        }
+
+        .doctors-consultation-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px 24px;
+        }
+
+        @media (max-width: 767px) {
+            .doctors-profile-page {
+                padding: 45px 0;
+            }
+
+            .doctors-profile-card,
+            .doctors-consultation-card {
+                padding: 22px;
+                border-radius: 18px;
+            }
+
+            .doctors-profile-portrait {
+                max-width: 360px;
+                margin: 0 auto;
+            }
+        }
+    </style>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-5SDWQWJSN2"></script>
     <script>
@@ -86,7 +175,7 @@
     </script>
 </head>
 
-<body class="about-page">
+<body class="about-page doctors-profile-body">
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T8DQC2XQ" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
@@ -248,6 +337,200 @@
         </div>
     </header>
     <!-- Header End -->
+
+    <!-- Page Header Start -->
+    <div class="page-header bg-section dark-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="page-header-box">
+                        <span class="page-header-title text-anime-style-3" data-cursor="-opaque">Doctor's Profile</span>
+                        <nav class="wow fadeInUp" aria-label="breadcrumb">
+                            <ol class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                <li class="breadcrumb-item"><a href="about">About Us</a></li>
+                                <li class="breadcrumb-item active" aria-current="page">Doctor's Profile</li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+    <main class="doctors-profile-page">
+        <div class="container">
+            <div class="post-entry doctors-profile-content">
+                <h1 class="text-anime-style-3" data-cursor="-opaque">Meet our hair transplant doctors in Dhaka</h1>
+                <p class="wow fadeInUp">Choosing a hair transplant doctor is the most important decision you will make before treatment. The surgeon's training, the way they plan your hairline, and the follow-up you receive matter more than any package or promotion.</p>
+                <p class="wow fadeInUp">At <a href="https://hairtreat.com.bd/">HairTreat</a>, a doctor-led clinic in <a href="https://hairtreat.com.bd/service-area/uttara">Uttara</a>, <a href="https://hairtreat.com.bd/service-area/dhaka">Dhaka</a>, every patient is seen by a qualified doctor who examines the scalp, checks the donor area, and explains the options honestly. Below you can read about the doctors who will guide you from your first consultation to your final follow-up visit.</p>
+                <p class="wow fadeInUp"><a class="btn-default" href="https://wa.me/8801805002681">Book Free Consultation</a></p>
+                <section class="doctors-profile-card">
+                    <div class="row g-4 align-items-start">
+                        <div class="col-lg-4 order-lg-2">
+                            <figure class="doctors-profile-portrait">
+                                <img src="images/expert-doctors/dr-sm-jakaria-hairtreat.jpg" alt="Dr. S.M. Jakaria Hridoy, hair transplant specialist at HairTreat" loading="lazy">
+                            </figure>
+                        </div>
+                        <div class="col-lg-8 order-lg-1">
+                            <h2 class="wow fadeInUp">Dr. S.M. Jakaria Hridoy: Hair transplant specialist</h2>
+                            <p class="wow fadeInUp">Dr. Jakaria leads the hair transplant work at HairTreat. He graduated with an MBBS in Dhaka in 2019 and then trained further in hair restoration and the science of hair and scalp disorders. He has more than 5 years of experience in hair restoration and also holds the roles of Deputy Medical Director and Chief Consultant at Bangladesh Hair Transplant Centre.</p>
+                            <p class="wow fadeInUp"><strong>Qualifications and training</strong></p>
+                            <ul class="wow fadeInUp">
+                                <li>MBBS (Dhaka)</li>
+                                <li>DOC (Skin and VD)</li>
+                                <li>MCHT, Master's in Hair Transplant (India)</li>
+                                <li>Fellowship in Trichology (Punjab, India)</li>
+                                <li>Additional training in PRP therapy, P-Shot, and sexual medicine</li>
+                            </ul>
+                            <p class="wow fadeInUp"><strong>Areas of practice</strong></p>
+                            <ul class="wow fadeInUp">
+                                <li>Hair transplant for men, including <a href="https://hairtreat.com.bd/hair-transplant/method/fue">FUE</a>, <a href="https://hairtreat.com.bd/hair-transplant/method/sapphire">Sapphire FUE</a>, <a href="https://hairtreat.com.bd/hair-transplant/method/dhi">DHI</a>, and <a href="https://hairtreat.com.bd/hair-transplant/method/fut-hair-transplant">FUT</a></li>
+                                <li><a href="https://hairtreat.com.bd/hair-transplant/female-hair-transplant">Female hair transplant</a></li>
+                                <li><a href="https://hairtreat.com.bd/hair-transplant/hair-line-correction">Hairline correction</a></li>
+                                <li><a href="https://hairtreat.com.bd/hair-transplant/beard-transplant">Beard transplant</a> and <a href="https://hairtreat.com.bd/hair-transplant/eyebrow-transplant">eyebrow transplant</a></li>
+                                <li><a href="https://hairtreat.com.bd/other-treatments/hair-prp">Hair PRP</a> and <a href="https://hairtreat.com.bd/other-treatments/gfc-prp">GFC PRP</a></li>
+                                <li> <a href="https://hairtreat.com.bd/other-treatments/p-shot">P-Shot</a></li>
+                            </ul>
+                            <h3 class="wow fadeInUp">Beyond the clinic</h3>
+                            <p class="wow fadeInUp">Dr. Jakaria is also the founder and chairman of the Free Medicine Bank, a charitable organization. He sees patients at the HairTreat Uttara clinic and at his Tangail chamber, Dr. Jakaria Skin, Sex Physician and Hair Transplant Surgeon.</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="doctors-profile-card">
+                    <div class="row g-4 align-items-start">
+                        <div class="col-lg-4">
+                            <figure class="doctors-profile-portrait">
+                                <img src="images/expert-doctors/dr-runa-hairtreat.png" alt="Dr. Runa, Medical Officer at HairTreat" loading="lazy">
+                            </figure>
+                        </div>
+                        <div class="col-lg-8">
+                            <h2 class="wow fadeInUp">Dr. Runa: Medical Officer</h2>
+                            <p class="wow fadeInUp">Dr. Runa holds an MBBS from Dhaka and has more than 5 years of experience. She has special training in laser treatment, PRP, and hair transplant. Dr. Runa supports patients through consultation, treatment, and follow-up care, so you have a familiar face at each stage of your journey.</p>
+                            <p class="wow fadeInUp"><strong>Qualifications and training</strong></p>
+                            <ul class="wow fadeInUp">
+                                <li>MBBS (Dhaka)</li>
+                                <li>Special training in laser treatment, PRP, and hair transplant</li>
+                            </ul>
+                            <p class="wow fadeInUp"><strong>Areas of practice</strong></p>
+                            <ul class="wow fadeInUp">
+                                <li>Patient consultation and treatment support</li>
+                                <li><a href="https://hairtreat.com.bd/other-treatments/laser-hair-removal">Laser hair removal</a></li>
+                                <li>PRP-based hair therapy</li>
+                                <li>Post-treatment follow-up and recovery guidance</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+                <h3 class="wow fadeInUp">How our doctors plan your treatment</h3>
+                <p class="wow fadeInUp">Every plan at HairTreat starts with a medical assessment, not a sales pitch. Our doctors follow the same steps with each patient:</p>
+                <ol class="wow fadeInUp">
+                    <li><strong>Assessment:</strong> They check your hair-loss pattern, scalp condition, donor area, and medical history.</li>
+                    <li><strong>Honest advice:</strong> If a hair transplant is not right for you, or PRP or another non-surgical option would suit you better, they will tell you so.</li>
+                    <li><strong>Natural design:</strong> Hairline, density, and graft direction are planned around your face, your age, and the hair loss you may have in the future.</li>
+                    <li><strong>Clear costs:</strong> After your consultation you receive a personal estimate, so the graft count and total cost are clear before you decide.</li>
+                    <li><strong>Follow-up care:</strong> Recovery guidance and follow-up visits are part of every treatment.</li>
+                </ol>
+                <h3 class="wow fadeInUp">Experience you can check</h3>
+                <p class="wow fadeInUp">HairTreat has more than 5 years of experience in hair restoration and has completed over 1,000 procedures and patient cases. You can see the outcomes yourself in our <a href="https://hairtreat.com.bd/results/before-and-after">before and after gallery</a> and read <a href="https://hairtreat.com.bd/results/patient-reviews">patient reviews</a> before you book.</p>
+                <section class="doctors-consultation-card">
+                    <h3 class="wow fadeInUp">Book a free consultation with our doctors</h3>
+                    <p class="wow fadeInUp">Ready to talk about your hair? Visit us or send a request, and our team will arrange a time that suits you.</p>
+                    <ul class="wow fadeInUp">
+                        <li><a href="https://www.google.com/maps/place/Hair+Treat/@23.8755355,90.3879628,17z/data=!3m1!4b1!4m6!3m5!1s0xaeab4d22846befc1:0x5bce4e019fd18f28!8m2!3d23.8755355!4d90.3905377!16s%2Fg%2F11xlztc2gv?hl=en-US&amp;entry=ttu&amp;g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><strong>Uttara clinic:</strong> Lift 4, House 1/B, Garib E Newaz Avenue, Sector 11, Uttara, Dhaka 1230.</a> <a href="tel:+8801805002681">Call 01805 002681</a></li>
+                        <li><a href="https://www.google.com/maps/place/Dr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail/@24.2517124,89.9200072,645m/data=!3m1!1e3!4m14!1m7!3m6!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!2sDr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922!3m5!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922?hl=en-BD&amp;entry=ttu&amp;g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><strong>Tangail chamber:</strong> Dr. Jakaria Skin, Sex Physician and Hair Transplant Surgeon, Tangail.</a> <a href="tel:+8801805002688">Call 01805 002688</a></li>
+                        <li><strong>Appointment hours:</strong> 11 AM to 8 PM</li>
+                    </ul>
+                    <div class="doctors-consultation-actions wow fadeInUp">
+                        <a class="btn-default" href="https://wa.me/8801805002681">Book Free Consultation</a>
+                        <a class="btn-default" href="https://hairtreat.com.bd/about/contact-us">Contact Us</a>
+                    </div>
+                </section>
+            </div>
+            <section class="female-hair-transplant-faq-section hair-prp-faq-section hair-prp-content doctors-profile-faq">
+                <div class="page-single-faqs">
+                    <div class="section-title">
+                        <h2 class="text-anime-style-3" data-cursor="-opaque">FAQs about our doctors</h2>
+                    </div>
+                    <div class="faq-accordion" id="doctorsProfileFaq">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="doctorsProfileFaqHeading1"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#doctorsProfileFaqCollapse1" aria-expanded="true" aria-controls="doctorsProfileFaqCollapse1">Who will perform my hair transplant at HairTreat?</button></h3>
+                            <div id="doctorsProfileFaqCollapse1" class="accordion-collapse collapse show" aria-labelledby="doctorsProfileFaqHeading1" data-bs-parent="#doctorsProfileFaq">
+                                <div class="accordion-body">
+                                    <p>Your consultation and treatment plan are handled by our qualified doctors. The team is led by Dr. S.M. Jakaria Hridoy, with support from Dr. Runa and our clinical team.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="doctorsProfileFaqHeading2"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#doctorsProfileFaqCollapse2" aria-expanded="false" aria-controls="doctorsProfileFaqCollapse2">What are Dr. S.M. Jakaria Hridoy's qualifications?</button></h3>
+                            <div id="doctorsProfileFaqCollapse2" class="accordion-collapse collapse" aria-labelledby="doctorsProfileFaqHeading2" data-bs-parent="#doctorsProfileFaq">
+                                <div class="accordion-body">
+                                    <p>Dr. Jakaria completed his MBBS in Dhaka in 2019. He also holds a DOC (Skin and VD), an MCHT (Master's in Hair Transplant) from India, and a Fellowship in Trichology from Punjab, India.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="doctorsProfileFaqHeading3"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#doctorsProfileFaqCollapse3" aria-expanded="false" aria-controls="doctorsProfileFaqCollapse3">Does Dr. Runa perform hair transplants?</button></h3>
+                            <div id="doctorsProfileFaqCollapse3" class="accordion-collapse collapse" aria-labelledby="doctorsProfileFaqHeading3" data-bs-parent="#doctorsProfileFaq">
+                                <div class="accordion-body">
+                                    <p>Dr. Runa has special training in laser treatment, PRP, and hair transplant. She supports patients through consultation, treatment, and follow-up, working alongside the lead doctor.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="doctorsProfileFaqHeading4"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#doctorsProfileFaqCollapse4" aria-expanded="false" aria-controls="doctorsProfileFaqCollapse4">HairTreat-এ হেয়ার ট্রান্সপ্লান্ট কে করেন?</button></h3>
+                            <div id="doctorsProfileFaqCollapse4" class="accordion-collapse collapse" aria-labelledby="doctorsProfileFaqHeading4" data-bs-parent="#doctorsProfileFaq">
+                                <div class="accordion-body">
+                                    <p>HairTreat-এ অভিজ্ঞ চিকিৎসকদের তত্ত্বাবধানে হেয়ার ট্রান্সপ্লান্ট করা হয়। ডা. এস. এম. জাকারিয়া হৃদয় চিকিৎসা দলের নেতৃত্ব দেন এবং ডা. রুনা রোগীদের চিকিৎসা ও ফলোআপে সহায়তা করেন।</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="doctorsProfileFaqHeading5"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#doctorsProfileFaqCollapse5" aria-expanded="false" aria-controls="doctorsProfileFaqCollapse5">হেয়ার ট্রান্সপ্লান্টের আগে কি ফ্রি কনসালটেশন পাওয়া যায়?</button></h3>
+                            <div id="doctorsProfileFaqCollapse5" class="accordion-collapse collapse" aria-labelledby="doctorsProfileFaqHeading5" data-bs-parent="#doctorsProfileFaq">
+                                <div class="accordion-body">
+                                    <p>হ্যাঁ, HairTreat-এ প্রথম কনসালটেশন সম্পূর্ণ ফ্রি। এ সময় চিকিৎসক আপনার চুল ও স্ক্যাল্প পরীক্ষা করে উপযুক্ত চিকিৎসা পদ্ধতি এবং সম্ভাব্য খরচ সম্পর্কে জানাবেন।</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="doctorsProfileFaqHeading6"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#doctorsProfileFaqCollapse6" aria-expanded="false" aria-controls="doctorsProfileFaqCollapse6">হেয়ার ট্রান্সপ্লান্টের জন্য কি সবাই উপযুক্ত?</button></h3>
+                            <div id="doctorsProfileFaqCollapse6" class="accordion-collapse collapse" aria-labelledby="doctorsProfileFaqHeading6" data-bs-parent="#doctorsProfileFaq">
+                                <div class="accordion-body">
+                                    <p>না, সবার জন্য হেয়ার ট্রান্সপ্লান্ট উপযুক্ত নয়। চিকিৎসক আপনার চুল পড়ার ধরন, স্ক্যাল্পের অবস্থা ও ডোনার এরিয়া পরীক্ষা করে সিদ্ধান্ত দেবেন। প্রয়োজন অনুযায়ী PRP বা অন্যান্য নন-সার্জিক্যাল চিকিৎসার পরামর্শও দিতে পারেন।</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="doctorsProfileFaqHeading7"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#doctorsProfileFaqCollapse7" aria-expanded="false" aria-controls="doctorsProfileFaqCollapse7">Is the first consultation with the doctor free?</button></h3>
+                            <div id="doctorsProfileFaqCollapse7" class="accordion-collapse collapse" aria-labelledby="doctorsProfileFaqHeading7" data-bs-parent="#doctorsProfileFaq">
+                                <div class="accordion-body">
+                                    <p>Yes. During the free consultation, the doctor examines your hair and scalp and explains your treatment options and expected cost.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="doctorsProfileFaqHeading8"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#doctorsProfileFaqCollapse8" aria-expanded="false" aria-controls="doctorsProfileFaqCollapse8">Can I meet the doctor outside Dhaka?</button></h3>
+                            <div id="doctorsProfileFaqCollapse8" class="accordion-collapse collapse" aria-labelledby="doctorsProfileFaqHeading8" data-bs-parent="#doctorsProfileFaq">
+                                <div class="accordion-body">
+                                    <p>Yes. Besides our Uttara clinic, we have a chamber in Tangail. See the <a href="https://hairtreat.com.bd/about/hours-and-location">hours and locations page</a> for details.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="doctorsProfileFaqHeading9"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#doctorsProfileFaqCollapse9" aria-expanded="false" aria-controls="doctorsProfileFaqCollapse9">Will the doctor tell me if I am not a good candidate?</button></h3>
+                            <div id="doctorsProfileFaqCollapse9" class="accordion-collapse collapse" aria-labelledby="doctorsProfileFaqHeading9" data-bs-parent="#doctorsProfileFaq">
+                                <div class="accordion-body">
+                                    <p>Yes. If you are not a suitable candidate for a transplant or would do better with PRP or another non-surgical option, our doctors will say so.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
 
     <footer class="main-footer bg-section dark-section">
         <div class="container">
