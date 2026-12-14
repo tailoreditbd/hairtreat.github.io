@@ -130,10 +130,6 @@
 
         .doctors-consultation-card {
             margin: 40px 0;
-            padding: 32px;
-            border: 1px solid var(--divider-color);
-            border-radius: 24px;
-            background: var(--secondary-color);
         }
 
         .doctors-profile-faq {
@@ -142,9 +138,38 @@
 
         .doctors-consultation-actions {
             display: flex;
-            flex-wrap: wrap;
+            flex-direction: column;
             align-items: center;
-            gap: 20px 24px;
+            gap: 16px;
+        }
+
+        .doctors-consultation-card .appointment-banner-title {
+            margin: 0 0 15px;
+            color: var(--white-color);
+            font-size: 28px;
+        }
+
+        .doctors-consultation-card .appointment-banner-info {
+            text-align: left;
+        }
+
+        .doctors-consultation-card .doctors-consultation-description,
+        .doctors-consultation-card .appointment-banner-info li {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 15px;
+        }
+
+        .doctors-consultation-card .appointment-banner-info a:not(.btn-default) {
+            color: #8ac3ff;
+        }
+
+        .doctors-consultation-actions a.btn-appointment-red {
+            color: var(--white-color);
+        }
+
+        .doctors-consultation-actions a.btn-appointment-red:hover {
+            color: var(--white-color);
+            text-decoration: none;
         }
 
         @media (max-width: 767px) {
@@ -152,8 +177,7 @@
                 padding: 45px 0;
             }
 
-            .doctors-profile-card,
-            .doctors-consultation-card {
+            .doctors-profile-card {
                 padding: 22px;
                 border-radius: 18px;
             }
@@ -434,18 +458,34 @@
                 </ol>
                 <h3 class="wow fadeInUp">Experience you can check</h3>
                 <p class="wow fadeInUp">HairTreat has more than 5 years of experience in hair restoration and has completed over 1,000 procedures and patient cases. You can see the outcomes yourself in our <a href="https://hairtreat.com.bd/results/before-and-after">before and after gallery</a> and read <a href="https://hairtreat.com.bd/results/patient-reviews">patient reviews</a> before you book.</p>
-                <section class="doctors-consultation-card">
-                    <h3 class="wow fadeInUp">Book a free consultation with our doctors</h3>
-                    <p class="wow fadeInUp">Ready to talk about your hair? Visit us or send a request, and our team will arrange a time that suits you.</p>
-                    <ul class="wow fadeInUp">
+                <section class="doctors-consultation-card" aria-labelledby="doctorsConsultationTitle">
+                    <div class="appointment-banner-box">
+                        <div class="row align-items-center">
+                            <div class="col-lg-3 col-md-4">
+                                <div class="appointment-banner-image-placeholder">
+                                    <img src="images/appintment-section.png" alt="Consultation with the HairTreat doctors" loading="lazy">
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-8">
+                                <div class="appointment-banner-info">
+                                    <h3 class="appointment-banner-title" id="doctorsConsultationTitle">Book a free consultation with our doctors</h3>
+                                    <p class="doctors-consultation-description">Ready to talk about your hair? Visit us or send a request, and our team will arrange a time that suits you.</p>
+                                    <ul class="wow fadeInUp">
                         <li><a href="https://www.google.com/maps/place/Hair+Treat/@23.8755355,90.3879628,17z/data=!3m1!4b1!4m6!3m5!1s0xaeab4d22846befc1:0x5bce4e019fd18f28!8m2!3d23.8755355!4d90.3905377!16s%2Fg%2F11xlztc2gv?hl=en-US&amp;entry=ttu&amp;g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><strong>Uttara clinic:</strong> Lift 4, House 1/B, Garib E Newaz Avenue, Sector 11, Uttara, Dhaka 1230.</a> <a href="tel:+8801805002681">Call 01805 002681</a></li>
                         <li><a href="https://www.google.com/maps/place/Dr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail/@24.2517124,89.9200072,645m/data=!3m1!1e3!4m14!1m7!3m6!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!2sDr.+Jakaria+Skin,Sex+Physician+and+Hair+Transplant+Surgeon+Tangail!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922!3m5!1s0x39fdfb7a860f32d5:0x7bb1737cfcd34788!8m2!3d24.2517124!4d89.9200072!16s%2Fg%2F11mrcml922?hl=en-BD&amp;entry=ttu&amp;g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><strong>Tangail chamber:</strong> Dr. Jakaria Skin, Sex Physician and Hair Transplant Surgeon, Tangail.</a> <a href="tel:+8801805002688">Call 01805 002688</a></li>
                         <li><strong>Appointment hours:</strong> 11 AM to 8 PM</li>
                     </ul>
-                    <div class="doctors-consultation-actions wow fadeInUp">
-                        <a class="btn-default" href="https://wa.me/8801805002681">Book Free Consultation</a>
-                        <a class="btn-default" href="https://hairtreat.com.bd/about/contact-us">Contact Us</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-3">
+                                <div class="doctors-consultation-actions">
+                                    <a class="btn-appointment-red" href="https://wa.me/8801805002681">Book Free Consultation</a>
+                                    <a class="btn-appointment-red" href="https://hairtreat.com.bd/about/contact-us">Contact Us</a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
+
                 </section>
             </div>
             <section class="female-hair-transplant-faq-section hair-prp-faq-section hair-prp-content doctors-profile-faq">
