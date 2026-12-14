@@ -7,6 +7,12 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Consultation questions blog: keep all variants on the clean canonical URL.
+  RewriteCond %{THE_REQUEST} \s/+[^\s?]*blog/questions-to-ask-before-hair-transplant-consultation/index\.html(?:[?\s]) [NC]
+  RewriteRule ^blog/questions-to-ask-before-hair-transplant-consultation/index\.html$ blog/questions-to-ask-before-hair-transplant-consultation [NC,R=301,L]
+  RewriteRule ^blog/questions-to-ask-before-hair-transplant-consultation(?:\.html|/)$ blog/questions-to-ask-before-hair-transplant-consultation [NC,R=301,L]
+  RewriteRule ^blog/questions-to-ask-before-hair-transplant-consultation$ blog/questions-to-ask-before-hair-transplant-consultation/index.html [NC,L]
+
   # Hair transplant cost blog: serve and redirect to the clean canonical URL.
   RewriteCond %{THE_REQUEST} \s/+[^\s?]*blog/hair-transplant-cost/index\.html(?:[?\s]) [NC]
   RewriteRule ^blog/hair-transplant-cost/index\.html$ blog/hair-transplant-cost [NC,R=301,L]
