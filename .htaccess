@@ -7,6 +7,12 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Hair transplant cost blog: serve and redirect to the clean canonical URL.
+  RewriteCond %{THE_REQUEST} \s/+[^\s?]*blog/hair-transplant-cost/index\.html(?:[?\s]) [NC]
+  RewriteRule ^blog/hair-transplant-cost/index\.html$ blog/hair-transplant-cost [NC,R=301,L]
+  RewriteRule ^blog/hair-transplant-cost(?:\.html|/)$ blog/hair-transplant-cost [NC,R=301,L]
+  RewriteRule ^blog/hair-transplant-cost$ blog/hair-transplant-cost/index.html [NC,L]
+
   # Doctor's Profile belongs under About. Keep legacy links redirected.
   RewriteRule ^doctors?-profile(?:\.html|/index\.html|/)?$ about/doctors-profile [NC,R=301,L]
   RewriteRule ^about/doctors-profile/$ about/doctors-profile [NC,R=301,L]
