@@ -7,6 +7,12 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Bangla hair fall article: keep variants on the clean canonical URL.
+  RewriteCond %{THE_REQUEST} \s/+[^\s?]*blog/hair-fall-causes-and-treatment-bangla/index\.html(?:[?\s]) [NC]
+  RewriteRule ^blog/hair-fall-causes-and-treatment-bangla/index\.html$ blog/hair-fall-causes-and-treatment-bangla [NC,R=301,L]
+  RewriteRule ^blog/hair-fall-causes-and-treatment-bangla(?:\.html|/)$ blog/hair-fall-causes-and-treatment-bangla [NC,R=301,L]
+  RewriteRule ^blog/hair-fall-causes-and-treatment-bangla$ blog/hair-fall-causes-and-treatment-bangla/index.html [NC,L]
+
   # Consultation questions blog: keep all variants on the clean canonical URL.
   RewriteCond %{THE_REQUEST} \s/+[^\s?]*blog/questions-to-ask-before-hair-transplant-consultation/index\.html(?:[?\s]) [NC]
   RewriteRule ^blog/questions-to-ask-before-hair-transplant-consultation/index\.html$ blog/questions-to-ask-before-hair-transplant-consultation [NC,R=301,L]
